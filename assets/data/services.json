@@ -1,0 +1,74 @@
+[
+  {
+    "id": "srv-001",
+    "nombre": "Crédito",
+    "descripcion": "Productos de financiamiento para asociados: consumo, vivienda, empresarial",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-002",
+    "nombre": "Ahorro y Captación",
+    "descripcion": "Cuentas de ahorro, CDT y depósitos a término",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-003",
+    "nombre": "Canales Digitales",
+    "descripcion": "App móvil, portal web, banca virtual y cajeros",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-004",
+    "nombre": "Atención al Asociado",
+    "descripcion": "Servicio presencial, telefónico y virtual en oficinas",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-005",
+    "nombre": "Pagos y Transferencias",
+    "descripcion": "PSE, pagos de servicios públicos y transferencias interbancarias",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-006",
+    "nombre": "Seguros y Protección",
+    "descripcion": "Seguros de vida, hogar, desempleo y protección financiera",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-007",
+    "nombre": "Inversiones",
+    "descripcion": "Portafolios de inversión, fondos y rentabilidades",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-008",
+    "nombre": "Centrales de Riesgo",
+    "descripcion": "Reporte, corrección y consulta en centrales de riesgo",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-009",
+    "nombre": "Educación Cooperativa",
+    "descripcion": "Programas de educación financiera y cooperativa para asociados",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-010",
+    "nombre": "Vinculación y Retiro",
+    "descripcion": "Procesos de ingreso, actualización de datos y retiro de asociados",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-011",
+    "nombre": "Cartera y Cobranza",
+    "descripcion": "Gestión de mora, acuerdos de pago y reestructuración",
+    "estado": "activo"
+  },
+  {
+    "id": "srv-012",
+    "nombre": "Certificaciones y Documentos",
+    "descripcion": "Emisión de certificados tributarios, extractos y constancias",
+    "estado": "activo"
+  }
+]

@@ -1,0 +1,350 @@
+[
+  {
+    "id": "tsol-001",
+    "nombre": "Reversión del cobro indebido",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-002",
+    "nombre": "Emisión de certificado de crédito",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-003",
+    "nombre": "Ajuste de liquidación de cuota",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-004",
+    "nombre": "Corrección de tasa de interés aplicada",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-005",
+    "nombre": "Cancelación de seguro no autorizado",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-006",
+    "nombre": "Solicitud de documentos adicionales al asociado",
+    "categoria": "Crédito de Vivienda",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-007",
+    "nombre": "Aprobación y desembolso de crédito vivienda",
+    "categoria": "Crédito de Vivienda",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-008",
+    "nombre": "Corrección de tabla de amortización",
+    "categoria": "Crédito de Vivienda",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-009",
+    "nombre": "Emisión de paz y salvo hipotecario",
+    "categoria": "Crédito de Vivienda",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-010",
+    "nombre": "Aprobación de crédito empresarial",
+    "categoria": "Crédito Empresarial",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-011",
+    "nombre": "Ajuste de condiciones del crédito empresarial",
+    "categoria": "Crédito Empresarial",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-012",
+    "nombre": "Desembolso de crédito educativo",
+    "categoria": "Crédito Educativo",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-013",
+    "nombre": "Corrección de saldo en cuenta",
+    "categoria": "Cuenta de Ahorro",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-014",
+    "nombre": "Desbloqueo de cuenta de ahorro",
+    "categoria": "Cuenta de Ahorro",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-015",
+    "nombre": "Reversión de cuota de manejo cobrada",
+    "categoria": "Cuenta de Ahorro",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-016",
+    "nombre": "Investigación y aclaración de movimiento",
+    "categoria": "Cuenta de Ahorro",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-017",
+    "nombre": "Cancelación de renovación automática no autorizada",
+    "categoria": "CDT",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-018",
+    "nombre": "Corrección de tasa de CDT",
+    "categoria": "CDT",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-019",
+    "nombre": "Reprogramación de débito automático",
+    "categoria": "Ahorro Programado",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-020",
+    "nombre": "Corrección de estado de cuenta corriente",
+    "categoria": "Cuenta Corriente",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-021",
+    "nombre": "Restablecimiento de contraseña de app",
+    "categoria": "App Móvil",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-022",
+    "nombre": "Corrección de funcionalidad en app",
+    "categoria": "App Móvil",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-023",
+    "nombre": "Actualización forzada de aplicación móvil",
+    "categoria": "App Móvil",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-024",
+    "nombre": "Restablecimiento de acceso al portal web",
+    "categoria": "Portal Web",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-025",
+    "nombre": "Corrección de información en portal",
+    "categoria": "Portal Web",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-026",
+    "nombre": "Devolución de tarjeta retenida en cajero",
+    "categoria": "Cajero Automático",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-027",
+    "nombre": "Acreditación manual de retiro no dispensado",
+    "categoria": "Cajero Automático",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-028",
+    "nombre": "Procesamiento manual de transacción telefónica",
+    "categoria": "Banca Telefónica",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-029",
+    "nombre": "Capacitación y retroalimentación al asesor",
+    "categoria": "Atención Presencial",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-030",
+    "nombre": "Compensación por tiempo de espera excesivo",
+    "categoria": "Atención Presencial",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-031",
+    "nombre": "Corrección de información suministrada",
+    "categoria": "Atención Presencial",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-032",
+    "nombre": "Retroalimentación y capacitación al asesor telefónico",
+    "categoria": "Atención Telefónica",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-033",
+    "nombre": "Atención prioritaria por canal alterno",
+    "categoria": "Atención Virtual",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-034",
+    "nombre": "Acreditación manual del pago PSE",
+    "categoria": "Pago PSE",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-035",
+    "nombre": "Devolución del pago PSE duplicado",
+    "categoria": "Pago PSE",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-036",
+    "nombre": "Emisión de comprobante de pago PSE",
+    "categoria": "Pago PSE",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-037",
+    "nombre": "Reversión de transferencia fallida",
+    "categoria": "Transferencias Nacionales",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-038",
+    "nombre": "Reenvío de transferencia corregida",
+    "categoria": "Transferencias Nacionales",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-039",
+    "nombre": "Gestión de recuperación de transferencia errónea",
+    "categoria": "Transferencias Nacionales",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-040",
+    "nombre": "Acreditación manual de pago de servicio",
+    "categoria": "Pago de Servicios Públicos",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-041",
+    "nombre": "Reversión de débito no autorizado",
+    "categoria": "Débito Automático",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-042",
+    "nombre": "Reprogramación de débito automático",
+    "categoria": "Débito Automático",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-043",
+    "nombre": "Cancelación de prima cobrada indebidamente",
+    "categoria": "Seguro de Vida",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-044",
+    "nombre": "Procesamiento de reclamación de seguro de vida",
+    "categoria": "Seguro de Vida",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-045",
+    "nombre": "Activación de cobertura de desempleo",
+    "categoria": "Seguro de Desempleo",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-046",
+    "nombre": "Apertura de proceso de reclamación de hogar",
+    "categoria": "Seguro de Hogar",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-047",
+    "nombre": "Cancelación de seguro deudor sobre crédito cancelado",
+    "categoria": "Seguro Deudor",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-048",
+    "nombre": "Solicitud de corrección ante DataCrédito",
+    "categoria": "Reporte en DataCrédito",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-049",
+    "nombre": "Actualización de reporte positivo en DataCrédito",
+    "categoria": "Reporte en DataCrédito",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-050",
+    "nombre": "Solicitud de corrección ante TransUnion",
+    "categoria": "Reporte en TransUnion",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-051",
+    "nombre": "Corrección de intereses de mora cobrados",
+    "categoria": "Gestión de Mora",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-052",
+    "nombre": "Cese de gestión de cobranza inapropiada",
+    "categoria": "Gestión de Mora",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-053",
+    "nombre": "Aprobación de reestructuración de crédito",
+    "categoria": "Reestructuración de Crédito",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-054",
+    "nombre": "Emisión de certificado tributario corregido",
+    "categoria": "Certificado Tributario",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-055",
+    "nombre": "Emisión de extracto corregido",
+    "categoria": "Extracto de Cuenta",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-056",
+    "nombre": "Emisión de paz y salvo de crédito",
+    "categoria": "Paz y Salvo",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-057",
+    "nombre": "Aprobación de ampliación de plazo",
+    "categoria": "Refinanciación de Crédito",
+    "estado": "activo"
+  },
+  {
+    "id": "tsol-058",
+    "nombre": "Aprobación de período de gracia",
+    "categoria": "Refinanciación de Crédito",
+    "estado": "activo"
+  }
+]

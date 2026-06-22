@@ -1,0 +1,362 @@
+[
+  {
+    "id": "tcau-001",
+    "nombre": "Error en liquidación de cuota mensual",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-002",
+    "nombre": "Cobro duplicado de cuota",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-003",
+    "nombre": "Aplicación incorrecta de tasa de interés",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-004",
+    "nombre": "Cobro de seguro sin autorización del asociado",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-005",
+    "nombre": "Incumplimiento de acuerdo de pago previo",
+    "categoria": "Crédito de Consumo",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-006",
+    "nombre": "Documentación incompleta para estudio",
+    "categoria": "Crédito de Vivienda",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-007",
+    "nombre": "Demora en proceso de estudio de crédito",
+    "categoria": "Crédito de Vivienda",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-008",
+    "nombre": "Error en cálculo de amortización hipotecaria",
+    "categoria": "Crédito de Vivienda",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-009",
+    "nombre": "Requisitos no cumplidos por la empresa",
+    "categoria": "Crédito Empresarial",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-010",
+    "nombre": "Demora en análisis de riesgo empresarial",
+    "categoria": "Crédito Empresarial",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-011",
+    "nombre": "Documentación académica incompleta",
+    "categoria": "Crédito Educativo",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-012",
+    "nombre": "Demora en desembolso educativo",
+    "categoria": "Crédito Educativo",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-013",
+    "nombre": "Error de sistema en actualización de saldo",
+    "categoria": "Cuenta de Ahorro",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-014",
+    "nombre": "Retención judicial aplicada sobre la cuenta",
+    "categoria": "Cuenta de Ahorro",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-015",
+    "nombre": "Cobro de cuota de manejo no pactado",
+    "categoria": "Cuenta de Ahorro",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-016",
+    "nombre": "Movimiento no reconocido por el asociado",
+    "categoria": "Cuenta de Ahorro",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-017",
+    "nombre": "Renovación automática no autorizada",
+    "categoria": "CDT",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-018",
+    "nombre": "Tasa de CDT diferente a la pactada",
+    "categoria": "CDT",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-019",
+    "nombre": "Falla en débito automático programado",
+    "categoria": "Ahorro Programado",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-020",
+    "nombre": "Cheque devuelto por error del sistema",
+    "categoria": "Cuenta Corriente",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-021",
+    "nombre": "Falla técnica en plataforma móvil",
+    "categoria": "App Móvil",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-022",
+    "nombre": "Credenciales bloqueadas por intentos fallidos",
+    "categoria": "App Móvil",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-023",
+    "nombre": "Actualización de app con errores",
+    "categoria": "App Móvil",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-024",
+    "nombre": "Incompatibilidad con versión de sistema operativo",
+    "categoria": "App Móvil",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-025",
+    "nombre": "Falla en servidor web",
+    "categoria": "Portal Web",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-026",
+    "nombre": "Sesión expirada prematuramente",
+    "categoria": "Portal Web",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-027",
+    "nombre": "Falla mecánica en dispensador de cajero",
+    "categoria": "Cajero Automático",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-028",
+    "nombre": "Error en comunicación con red bancaria",
+    "categoria": "Cajero Automático",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-029",
+    "nombre": "Alta demanda en línea telefónica",
+    "categoria": "Banca Telefónica",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-030",
+    "nombre": "Alta demanda de usuarios en oficina",
+    "categoria": "Atención Presencial",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-031",
+    "nombre": "Personal insuficiente en turno",
+    "categoria": "Atención Presencial",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-032",
+    "nombre": "Falla en sistema de turnos",
+    "categoria": "Atención Presencial",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-033",
+    "nombre": "Asesor sin capacitación adecuada",
+    "categoria": "Atención Presencial",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-034",
+    "nombre": "Asesor sin información actualizada",
+    "categoria": "Atención Telefónica",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-035",
+    "nombre": "Falla en sistema de gestión de llamadas",
+    "categoria": "Atención Telefónica",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-036",
+    "nombre": "Falla en plataforma de chat",
+    "categoria": "Atención Virtual",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-037",
+    "nombre": "Falla en pasarela de pago PSE",
+    "categoria": "Pago PSE",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-038",
+    "nombre": "Error en referencia de pago PSE",
+    "categoria": "Pago PSE",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-039",
+    "nombre": "Timeout en transacción PSE",
+    "categoria": "Pago PSE",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-040",
+    "nombre": "Datos del destinatario incorrectos",
+    "categoria": "Transferencias Nacionales",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-041",
+    "nombre": "Falla en red interbancaria ACH",
+    "categoria": "Transferencias Nacionales",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-042",
+    "nombre": "Cuenta destino inexistente o inactiva",
+    "categoria": "Transferencias Nacionales",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-043",
+    "nombre": "Error en convenio de pago de servicios",
+    "categoria": "Pago de Servicios Públicos",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-044",
+    "nombre": "Autorización de débito no registrada",
+    "categoria": "Débito Automático",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-045",
+    "nombre": "Saldo insuficiente al momento del débito",
+    "categoria": "Débito Automático",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-046",
+    "nombre": "Prima cobrada sin vinculación activa",
+    "categoria": "Seguro de Vida",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-047",
+    "nombre": "Error en beneficiarios registrados",
+    "categoria": "Seguro de Vida",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-048",
+    "nombre": "Documentación insuficiente para reclamación",
+    "categoria": "Seguro de Desempleo",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-049",
+    "nombre": "Siniestro no cubierto por póliza",
+    "categoria": "Seguro de Hogar",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-050",
+    "nombre": "Seguro deudor cobrado sobre crédito cancelado",
+    "categoria": "Seguro Deudor",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-051",
+    "nombre": "Reporte negativo por obligation ya cancelada",
+    "categoria": "Reporte en DataCrédito",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-052",
+    "nombre": "Demora en actualización de reporte positivo",
+    "categoria": "Reporte en DataCrédito",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-053",
+    "nombre": "Información desactualizada en TransUnion",
+    "categoria": "Reporte en TransUnion",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-054",
+    "nombre": "Cobro de intereses de mora incorrectos",
+    "categoria": "Gestión de Mora",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-055",
+    "nombre": "Llamadas de cobranza en horarios no permitidos",
+    "categoria": "Gestión de Mora",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-056",
+    "nombre": "Demora en análisis de reestructuración",
+    "categoria": "Reestructuración de Crédito",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-057",
+    "nombre": "Error en valores del certificado tributario",
+    "categoria": "Certificado Tributario",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-058",
+    "nombre": "Extracto con movimientos incorrectos",
+    "categoria": "Extracto de Cuenta",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-059",
+    "nombre": "Demora en emisión de paz y salvo",
+    "categoria": "Paz y Salvo",
+    "estado": "activo"
+  },
+  {
+    "id": "tcau-060",
+    "nombre": "Condiciones de refinanciación no acordadas",
+    "categoria": "Refinanciación de Crédito",
+    "estado": "activo"
+  }
+]

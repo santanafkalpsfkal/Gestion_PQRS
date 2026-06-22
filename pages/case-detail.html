@@ -1,0 +1,900 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Detalle de caso - SCKsystems FPQRS">
+  <title>Detalle de Caso | Gestión PQRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/components.css" rel="stylesheet">
+  <link href="../assets/css/pages.css" rel="stylesheet">
+  <link href="../assets/css/responsive.css" rel="stylesheet">
+</head>
+<body class="page-app page-case-detail">
+
+  <div class="app-layout">
+    <div id="sidebar-container"></div>
+
+    <main class="app-main" role="main">
+      <div id="navbar-container"></div>
+
+      <div class="app-content case-detail-page">
+
+        <article id="case-detail-content" class="case-detail-view">
+
+          <div class="case-detail-top">
+            <div class="case-detail-top__main">
+              <nav class="case-breadcrumb" aria-label="Navegación">
+                <a href="inbox.html" class="case-breadcrumb__link">Bandeja de Casos</a>
+                <span class="case-breadcrumb__sep" aria-hidden="true">/</span>
+                <span class="case-breadcrumb__current" id="case-breadcrumb-radicado">FPQRS-2026-04779</span>
+              </nav>
+
+              <header class="case-detail-hero">
+                <div class="case-detail-hero__row">
+                  <h1 class="case-detail-hero__title" id="case-radicado">FPQRS-2026-04779</h1>
+                  <div class="case-detail-hero__badges" id="case-header-badges">
+                    <span class="case-badge case-badge--pendiente" id="badge-estado">Pendiente de Información</span>
+                    <span class="case-badge case-badge--queja" id="badge-tipo">Queja</span>
+                    <span class="case-badge case-badge--vencido" id="badge-sla">Vencido</span>
+                  </div>
+                </div>
+                <p class="case-detail-hero__meta" id="case-meta">
+                  Radicado el 04/05/2026 18:00 · Canal: App Móvil
+                </p>
+              </header>
+            </div>
+
+            <div class="case-detail-top__action">
+              <button type="button" class="btn-reasignar-case" id="btn-reasignar-sla" data-open-reassign>Reasignar</button>
+            </div>
+          </div>
+
+          <div class="sla-alert-banner" id="sla-alert-banner" role="alert">
+            <div class="sla-alert-banner__content">
+              <i class="bi bi-exclamation-triangle-fill sla-alert-banner__icon" aria-hidden="true"></i>
+              <div class="sla-alert-banner__text">
+                <h2 class="sla-alert-banner__title" id="sla-alert-title">SLA vencido — Atención urgente requerida</h2>
+                <p class="sla-alert-banner__desc" id="sla-alert-message">
+                  La fecha límite de respuesta fue <strong>05/05/2026 03:00</strong>. Este caso requiere acción inmediata.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-info-grid">
+            <div class="case-info-grid__main">
+              <section class="info-block-card" aria-labelledby="info-asociado-heading">
+                <header class="info-block-card__header">
+                  <h2 class="info-block-card__title" id="info-asociado-heading">
+                    <i class="bi bi-person info-block-card__icon" aria-hidden="true"></i>
+                    Datos del Asociado
+                  </h2>
+                </header>
+                <div class="info-block-card__body">
+                  <div class="info-field-grid">
+                    <div class="info-field">
+                      <label class="info-field__label">Nombre</label>
+                      <span class="info-field__value" id="info-asociado-nombre">Jorge Luis Patiño Restrepo</span>
+                    </div>
+                    <div class="info-field">
+                      <label class="info-field__label">Identificación</label>
+                      <span class="info-field__value" id="info-asociado-identificacion">CC 71456023</span>
+                    </div>
+                    <div class="info-field">
+                      <label class="info-field__label">Correo</label>
+                      <span class="info-field__value" id="info-asociado-correo">jl.patino@empresa.com.co</span>
+                    </div>
+                    <div class="info-field">
+                      <label class="info-field__label">Celular</label>
+                      <span class="info-field__value" id="info-asociado-celular">3209876543</span>
+                    </div>
+                    <div class="info-field info-field--span-2">
+                      <label class="info-field__label">Dirección</label>
+                      <span class="info-field__value" id="info-asociado-direccion">Av El Poblado #12-45, Medellín</span>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="info-block-card" aria-labelledby="info-caso-heading">
+                <header class="info-block-card__header">
+                  <h2 class="info-block-card__title" id="info-caso-heading">
+                    <i class="bi bi-briefcase info-block-card__icon" aria-hidden="true"></i>
+                    Datos del Caso
+                  </h2>
+                </header>
+                <div class="info-block-card__body">
+                  <div class="info-field-grid">
+                    <div class="info-field">
+                      <label class="info-field__label">Servicio</label>
+                      <span class="info-field__value" id="info-caso-servicio">Pagos y Transferencias</span>
+                    </div>
+                    <div class="info-field">
+                      <label class="info-field__label">Categoría</label>
+                      <span class="info-field__value" id="info-caso-categoria">Pago PSE</span>
+                    </div>
+                    <div class="info-field">
+                      <label class="info-field__label">Subcategoría</label>
+                      <span class="info-field__value" id="info-caso-subcategoria">Pago PSE no acreditado en destino</span>
+                    </div>
+                    <div class="info-field">
+                      <label class="info-field__label">Responsable</label>
+                      <span class="info-field__value" id="info-caso-responsable">Rodrigo Esteban Muñoz</span>
+                    </div>
+                    <div class="info-field">
+                      <label class="info-field__label">Prioridad</label>
+                      <span class="info-field__value">
+                        <span class="case-badge case-badge--critica" id="info-caso-prioridad">Crítica</span>
+                      </span>
+                    </div>
+                    <div class="info-field">
+                      <label class="info-field__label">SLA aplicado</label>
+                      <span class="info-field__value" id="info-caso-sla-aplicado">4h</span>
+                    </div>
+                    <div class="info-field">
+                      <label class="info-field__label">Fecha límite SLA</label>
+                      <span class="info-field__value info-field__value--alert" id="info-fecha-limite-sla">05/05/2026 03:00</span>
+                    </div>
+                    <div class="info-field info-field--span-2">
+                      <label class="info-field__label">Tipo de causa</label>
+                      <span class="info-field__value" id="info-tipo-causa">Falla en pasarela de pago PSE</span>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <div class="case-info-grid__controls">
+              <section class="control-widget-card" aria-labelledby="widget-estado-actual-title">
+                <h3 class="control-widget-card__title" id="widget-estado-actual-title">Estado actual</h3>
+                <div class="status-widget">
+                  <div class="status-widget__row">
+                    <span class="status-widget__label">Estado</span>
+                    <span class="status-widget__value">
+                      <span class="case-badge case-badge--pendiente" id="estado-actual-estado">Pendiente de Información</span>
+                    </span>
+                  </div>
+                  <div class="status-widget__row">
+                    <span class="status-widget__label">Prioridad</span>
+                    <span class="status-widget__value">
+                      <span class="case-badge case-badge--critica" id="estado-actual-prioridad">Crítica</span>
+                    </span>
+                  </div>
+                  <div class="status-widget__row">
+                    <span class="status-widget__label">Responsable</span>
+                    <span class="status-widget__value status-widget__value--text" id="estado-actual-responsable">Rodrigo Esteban Muñoz</span>
+                  </div>
+                  <div class="status-widget__row">
+                    <span class="status-widget__label">SLA</span>
+                    <span class="status-widget__value status-widget__value--text" id="estado-actual-sla">4h</span>
+                  </div>
+                </div>
+              </section>
+
+              <section class="control-widget-card control-widget-card--overflow case-control-action-card" aria-labelledby="label-cambiar-estado">
+                <h3 class="control-widget-card__title" id="label-cambiar-estado">
+                  <i class="bi bi-gear control-widget-card__icon" aria-hidden="true"></i>
+                  Cambiar estado
+                </h3>
+                <div class="custom-select custom-select--estado" id="case-estado-custom-select">
+                  <button
+                    type="button"
+                    class="custom-select-trigger"
+                    id="case-estado-trigger"
+                    aria-haspopup="listbox"
+                    aria-expanded="false"
+                    aria-labelledby="label-cambiar-estado case-estado-trigger-badge"
+                  >
+                    <span class="custom-select-trigger__badge estado-badge estado-badge--pendiente-info" id="case-estado-trigger-badge">Pendiente de Información</span>
+                    <i class="bi bi-chevron-down custom-select-trigger__chevron" aria-hidden="true"></i>
+                  </button>
+                  <div class="custom-select-options hidden" id="case-estado-options" role="listbox" aria-label="Opciones de estado">
+                    <button type="button" class="custom-option-item" data-value="radicado" role="option">
+                      <span class="estado-badge estado-badge--radicado">Radicado</span>
+                    </button>
+                    <button type="button" class="custom-option-item" data-value="asignado" role="option">
+                      <span class="estado-badge estado-badge--asignado">Asignado</span>
+                    </button>
+                    <button type="button" class="custom-option-item" data-value="en_gestion" role="option">
+                      <span class="estado-badge estado-badge--en-gestion">En Gestión</span>
+                    </button>
+                    <button type="button" class="custom-option-item" data-value="respondido" role="option">
+                      <span class="estado-badge estado-badge--respondido">Respondido</span>
+                    </button>
+                    <button type="button" class="custom-option-item" data-value="reabierto" role="option">
+                      <span class="estado-badge estado-badge--reabierto">Reabierto</span>
+                    </button>
+                  </div>
+                  <input type="hidden" id="case-estado-value" value="pendiente_info">
+                </div>
+              </section>
+
+              <section class="control-widget-card case-control-action-card" aria-labelledby="label-cambiar-prioridad">
+                <h3 class="control-widget-card__title control-widget-card__title--warning" id="label-cambiar-prioridad">
+                  <i class="bi bi-exclamation-triangle-fill control-widget-card__icon control-widget-card__icon--warning" aria-hidden="true"></i>
+                  Cambiar prioridad
+                </h3>
+                <p class="control-widget-card__hint">
+                  Solo se muestran las prioridades permitidas para esta categoría. El SLA se recalculará automáticamente.
+                </p>
+                <button
+                  type="button"
+                  class="prioridad-trigger"
+                  id="prioridad-modal-trigger"
+                  aria-haspopup="dialog"
+                  aria-controls="prioridad-modal-overlay"
+                >
+                  <span class="prioridad-trigger__text" id="prioridad-actual-label">Prioridad actual: Crítica</span>
+                  <i class="bi bi-chevron-down prioridad-trigger__chevron" aria-hidden="true"></i>
+                </button>
+              </section>
+            </div>
+          </div>
+
+          <div class="tabs-and-actions-grid">
+            <div class="tabs-container-card">
+              <nav class="case-tabs-nav" role="tablist" aria-label="Secciones del caso">
+                <button type="button" class="case-tab is-active" role="tab" id="tab-descripcion" data-tab="descripcion" aria-selected="true" aria-controls="panel-descripcion">
+                  Descripción
+                </button>
+                <button type="button" class="case-tab" role="tab" id="tab-comentarios" data-tab="comentarios" aria-selected="false" aria-controls="panel-comentarios">
+                  Comentarios <span class="case-tab__count" id="tab-count-comentarios">3</span>
+                </button>
+                <button type="button" class="case-tab" role="tab" id="tab-adjuntos" data-tab="adjuntos" aria-selected="false" aria-controls="panel-adjuntos">
+                  Adjuntos <span class="case-tab__count" id="tab-count-adjuntos">3</span>
+                </button>
+                <button type="button" class="case-tab" role="tab" id="tab-historial" data-tab="historial" aria-selected="false" aria-controls="panel-historial">
+                  Historial <span class="case-tab__count" id="tab-count-historial">19</span>
+                </button>
+                <button type="button" class="case-tab" role="tab" id="tab-respuestas" data-tab="respuestas" aria-selected="false" aria-controls="panel-respuestas">
+                  Respuestas
+                </button>
+              </nav>
+
+              <div class="tabs-container-card__body">
+                <div class="case-tab-panels">
+                  <div class="case-tab-panel is-active" id="panel-descripcion" role="tabpanel" aria-labelledby="tab-descripcion">
+                    <div class="case-desc-block">
+                      <h3 class="case-desc-title">Descripción del caso</h3>
+                      <p class="case-desc-text" id="case-descripcion-text">
+                        Pago PSE por $2.350.000 al banco Davivienda no fue acreditado. Código: PSE-20260503-8847.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="case-tab-panel hidden" id="panel-comentarios" role="tabpanel" aria-labelledby="tab-comentarios" hidden>
+                    <div class="comments-tab-view">
+                      <header class="comments-tab-header">
+                        <div class="comments-tab-header__left">
+                          <i class="bi bi-chat-left-text comments-tab-header__icon" aria-hidden="true"></i>
+                          <h3 class="comments-tab-header__title">
+                            Comentarios <span class="comments-tab-header__count" id="comments-header-count">3</span>
+                          </h3>
+                        </div>
+                        <div class="comments-tab-header__right">
+                          <div class="comments-filter-pills" role="group" aria-label="Filtrar comentarios">
+                            <button type="button" class="comments-filter-pill is-active" data-comments-filter="todos">Todos</button>
+                            <button type="button" class="comments-filter-pill" data-comments-filter="interno">Internos</button>
+                            <button type="button" class="comments-filter-pill" data-comments-filter="visible">Visibles</button>
+                          </div>
+                          <button type="button" class="btn-add-comment" id="btn-add-comment">
+                            <i class="bi bi-plus-lg" aria-hidden="true"></i>
+                            Agregar comentario
+                          </button>
+                        </div>
+                      </header>
+
+                      <div class="new-comment-card" id="new-comment-card" aria-hidden="true">
+                        <header class="new-comment-card__header">
+                          <h4 class="new-comment-card__title">+ NUEVO COMENTARIO</h4>
+                        </header>
+                        <div class="new-comment-card__divider" aria-hidden="true"></div>
+                        <form class="new-comment-card__form" id="new-comment-form" novalidate>
+                          <div class="new-comment-field">
+                            <span class="new-comment-field__label" id="new-comment-type-label">
+                              TIPO DE COMENTARIO <span class="new-comment-field__required" aria-hidden="true">*</span>
+                            </span>
+                            <div class="new-comment-type-options" role="radiogroup" aria-labelledby="new-comment-type-label">
+                              <label class="new-comment-type-option">
+                                <input type="radio" class="new-comment-type-option__input" name="new-comment-type" value="interno" checked>
+                                <i class="bi bi-lock-fill new-comment-type-option__icon new-comment-type-option__icon--interno" aria-hidden="true"></i>
+                                <span class="new-comment-type-option__text">Interno</span>
+                              </label>
+                              <label class="new-comment-type-option new-comment-type-option--visible">
+                                <input type="radio" class="new-comment-type-option__input" name="new-comment-type" value="visible">
+                                <i class="bi bi-eye new-comment-type-option__icon new-comment-type-option__icon--visible" aria-hidden="true"></i>
+                                <span class="new-comment-type-option__text">Visible para el asociado</span>
+                              </label>
+                            </div>
+                            <p class="new-comment-type-hint" id="new-comment-type-hint">Solo visible para operadores internos del sistema.</p>
+                          </div>
+
+                          <div class="new-comment-field">
+                            <label class="new-comment-field__label" for="new-comment-text">
+                              COMENTARIO <span class="new-comment-field__required" aria-hidden="true">*</span>
+                            </label>
+                            <textarea
+                              class="new-comment-textarea"
+                              id="new-comment-text"
+                              rows="4"
+                              placeholder="Escriba el comentario del caso..."
+                            ></textarea>
+                            <p class="new-comment-char-count" id="new-comment-char-count">0 caracteres</p>
+                          </div>
+
+                          <footer class="new-comment-card__footer">
+                            <button type="button" class="btn-new-comment-cancel" id="btn-new-comment-cancel">Cancelar</button>
+                            <button type="button" class="btn-save-comment" id="btn-save-comment" disabled>
+                              <i class="bi bi-send-fill" aria-hidden="true"></i>
+                              Guardar comentario
+                            </button>
+                          </footer>
+                        </form>
+                      </div>
+
+                      <div class="comments-feed-list" id="case-comentarios-feed" role="list"></div>
+                      <p class="comments-feed-empty hidden" id="case-comentarios-empty" role="status">No hay comentarios para este filtro.</p>
+                    </div>
+                  </div>
+
+                  <div class="case-tab-panel hidden" id="panel-adjuntos" role="tabpanel" aria-labelledby="tab-adjuntos" hidden>
+                    <div class="attachments-tab-view">
+                      <header class="attachments-tab-header">
+                        <div class="attachments-tab-header__left">
+                          <i class="bi bi-paperclip attachments-tab-header__icon" aria-hidden="true"></i>
+                          <h3 class="attachments-tab-header__title">
+                            Adjuntos <span class="attachments-tab-header__count" id="attachments-header-count">3</span>
+                          </h3>
+                        </div>
+                        <button type="button" class="btn-add-attachment" id="btn-add-attachment">
+                          <i class="bi bi-plus-lg" aria-hidden="true"></i>
+                          Cargar adjunto
+                        </button>
+                      </header>
+
+                      <div class="new-attachment-card" id="new-attachment-card" aria-hidden="true">
+                        <header class="new-attachment-card__header">
+                          <h4 class="new-attachment-card__title">+ NUEVO ADJUNTO</h4>
+                        </header>
+                        <div class="new-attachment-card__divider" aria-hidden="true"></div>
+                        <form class="new-attachment-card__form" id="new-attachment-form" novalidate>
+                          <p class="new-attachment-security-note" role="note">
+                            <i class="bi bi-shield-check new-attachment-security-note__icon" aria-hidden="true"></i>
+                            Solo se permiten archivos seguros. Ejecutables, scripts y archivos comprimidos están bloqueados.
+                          </p>
+
+                          <div class="new-attachment-field">
+                            <label class="new-attachment-field__label" for="new-attachment-tipo">
+                              Tipo de adjunto <span class="new-attachment-field__required" aria-hidden="true">*</span>
+                            </label>
+                            <select class="new-attachment-select" id="new-attachment-tipo" required>
+                              <option value="soporte">Soporte</option>
+                              <option value="cierre">Cierre</option>
+                              <option value="prueba">Prueba</option>
+                              <option value="respuesta">Respuesta</option>
+                              <option value="otros">Otros</option>
+                            </select>
+                          </div>
+
+                          <div class="new-attachment-field">
+                            <span class="new-attachment-field__label" id="new-attachment-visibility-label">Visibilidad</span>
+                            <div class="new-attachment-visibility-options" role="radiogroup" aria-labelledby="new-attachment-visibility-label">
+                              <label class="new-attachment-visibility-option">
+                                <input type="radio" class="new-attachment-visibility-option__input" name="new-attachment-visibility" value="interno" checked>
+                                <i class="bi bi-lock-fill new-attachment-visibility-option__icon new-attachment-visibility-option__icon--interno" aria-hidden="true"></i>
+                                <span class="new-attachment-visibility-option__text">
+                                  Solo interno
+                                  <small class="new-attachment-visibility-option__hint">Gestión interna</small>
+                                </span>
+                              </label>
+                              <label class="new-attachment-visibility-option new-attachment-visibility-option--visible">
+                                <input type="radio" class="new-attachment-visibility-option__input" name="new-attachment-visibility" value="visible">
+                                <i class="bi bi-eye new-attachment-visibility-option__icon new-attachment-visibility-option__icon--visible" aria-hidden="true"></i>
+                                <span class="new-attachment-visibility-option__text">Visible al asociado</span>
+                              </label>
+                            </div>
+                          </div>
+
+                          <div class="new-attachment-field">
+                            <div class="new-attachment-dropzone" id="new-attachment-dropzone" role="button" tabindex="0" aria-label="Seleccionar o arrastrar archivos">
+                              <i class="bi bi-paperclip new-attachment-dropzone__icon" aria-hidden="true"></i>
+                              <p class="new-attachment-dropzone__title">Haga clic para seleccionar archivos o arrastre aquí</p>
+                              <p class="new-attachment-dropzone__detail">PDF, Word, Excel, imágenes — múltiples archivos permitidos</p>
+                              <input type="file" class="new-attachment-file-input" id="new-attachment-file-input" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg,.webp">
+                            </div>
+                            <ul class="new-attachment-pending-list hidden" id="new-attachment-pending-list" aria-live="polite"></ul>
+                          </div>
+
+                          <footer class="new-attachment-card__footer">
+                            <button type="button" class="btn-new-attachment-cancel" id="btn-new-attachment-cancel">Cancelar</button>
+                            <button type="button" class="btn-upload-attachment" id="btn-upload-attachment" disabled>Cargar archivos</button>
+                          </footer>
+                        </form>
+                      </div>
+
+                      <div class="attachments-list" id="case-adjuntos-feed" role="list"></div>
+                      <p class="attachments-feed-empty hidden" id="case-adjuntos-empty" role="status">No hay adjuntos registrados.</p>
+                    </div>
+                  </div>
+
+                  <div class="case-tab-panel hidden" id="panel-historial" role="tabpanel" aria-labelledby="tab-historial" hidden>
+                    <section class="history-tab-view" aria-label="Historial de eventos del caso">
+                      <header class="history-tab-header">
+                        <div class="history-tab-header__intro">
+                          <h3 class="history-tab-header__title h4 d-flex align-items-center gap-2 mb-1">
+                            <i class="bi bi-clock-history" aria-hidden="true"></i>
+                            Historial de eventos
+                          </h3>
+                          <p class="history-tab-header__subtitle text-muted small mb-0" id="history-tab-subtitle">
+                            Seguimiento cronológico de todas las acciones registradas en el caso.
+                          </p>
+                        </div>
+
+                        <div class="history-summary-badges" id="history-summary-badges" aria-label="Resumen por tipo de evento"></div>
+
+                        <div class="history-filter-scroll overflow-x-auto">
+                          <div class="history-filter-pills text-nowrap" id="history-filter-pills" role="group" aria-label="Filtrar eventos del historial"></div>
+                        </div>
+                      </header>
+
+                      <div class="history-timeline" id="case-historial-timeline" role="list" aria-live="polite"></div>
+                      <p class="history-feed-empty hidden" id="case-historial-empty" role="status">No hay eventos para este filtro.</p>
+                    </section>
+                  </div>
+
+                  <div class="case-tab-panel hidden" id="panel-respuestas" role="tabpanel" aria-labelledby="tab-respuestas" hidden>
+                    <div class="responses-tab-view">
+                      <div class="card responses-compose-card p-4">
+                        <h3 class="responses-compose-card__title h5 d-flex align-items-center gap-2 mb-4">
+                          <i class="bi bi-send" aria-hidden="true"></i>
+                          Redactar respuesta al asociado
+                        </h3>
+
+                        <form id="response-compose-form" class="responses-compose-form" novalidate>
+                          <div class="mb-3">
+                            <label class="responses-field-label" for="response-para-display">PARA</label>
+                            <div class="responses-field-static form-control-plaintext" id="response-para-display" aria-live="polite">
+                              jl.patino@empresa.com.co
+                            </div>
+                            <input type="hidden" id="response-para-email" value="jl.patino@empresa.com.co">
+                          </div>
+
+                          <div class="mb-3">
+                            <label class="responses-field-label" for="response-asunto">ASUNTO</label>
+                            <input
+                              type="text"
+                              class="form-control responses-input"
+                              id="response-asunto"
+                              placeholder="Re: Caso FPQRS-2026-04779"
+                              autocomplete="off"
+                            >
+                          </div>
+
+                          <div class="mb-3">
+                            <label class="responses-field-label" for="response-cuerpo">MENSAJE</label>
+                            <textarea
+                              class="form-control responses-textarea"
+                              id="response-cuerpo"
+                              rows="6"
+                              placeholder="Escriba aquí la respuesta que será enviada al asociado..."
+                            ></textarea>
+                          </div>
+
+                          <div class="action-footer action-footer--split d-flex justify-content-end align-items-center mt-4 pt-3 border-top gap-3">
+                            <button type="button" class="btn btn-primary" id="btn-enviar">
+                              <i class="bi bi-send" aria-hidden="true"></i>
+                              <span class="responses-send-btn__text">Enviar respuesta</span>
+                            </button>
+                          </div>
+                        </form>
+                      </div>
+
+                      <section class="responses-history mt-4" aria-labelledby="responses-history-title">
+                        <h4 class="responses-history__title" id="responses-history-title">
+                          RESPUESTAS ENVIADAS AL ASOCIADO
+                        </h4>
+                        <div class="responses-feed" id="case-respuestas-feed" role="list"></div>
+                        <p class="responses-feed-empty" id="case-respuestas-empty" role="status">
+                          No hay respuestas enviadas aún.
+                        </p>
+                      </section>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="management-sidebar" aria-label="Acciones de gestión del caso">
+              <section class="management-action-card management-action-card--reassign" aria-labelledby="reassign-card-title">
+                <h3 class="management-action-card__title" id="reassign-card-title">
+                  <i class="bi bi-person-gear management-action-card__icon" aria-hidden="true"></i>
+                  Reasignar caso
+                </h3>
+                <p class="management-action-card__desc">
+                  Transfiera la responsabilidad de este caso a otro operador activo del equipo.
+                </p>
+                <div class="reassign-responsable-box">
+                  <span class="reassign-responsable-box__text">
+                    Responsable: <strong id="sidebar-reassign-responsable">Rodrigo Esteban Muñoz</strong>
+                  </span>
+                </div>
+                <button type="button" class="btn-reassign-card" data-open-reassign>Reasignar caso</button>
+              </section>
+
+              <section class="management-action-card management-action-card--observation" aria-labelledby="case-observation-title">
+                <h3 class="case-observation-title" id="case-observation-title">Registrar observación</h3>
+                <textarea
+                  class="case-observation-textarea"
+                  id="case-observacion-input"
+                  rows="5"
+                  placeholder="Escriba aquí la observación o respuesta para el asociado..."
+                ></textarea>
+                <div class="case-observation-footer">
+                  <label class="case-notify-checkbox" for="case-notificar-asociado">
+                    <input type="checkbox" class="case-notify-checkbox__input" id="case-notificar-asociado">
+                    <span class="case-notify-checkbox__label">Notificar esta respuesta al asociado</span>
+                  </label>
+                  <button type="button" class="btn-registrar-observacion" id="btn-registrar-observacion">
+                    <span class="btn-registrar-observacion__label">Registrar observación</span>
+                    <span class="btn-registrar-observacion__spinner" aria-hidden="true">
+                      <span class="spinner-border spinner-border-sm" role="status"></span>
+                    </span>
+                  </button>
+                </div>
+              </section>
+
+              <section class="management-action-card management-action-card--final" aria-labelledby="case-final-actions-label">
+                <p class="case-final-actions__label" id="case-final-actions-label">ACCIONES FINALES</p>
+                <div class="case-final-actions__buttons">
+                  <button type="button" class="btn-cerrar-caso-action" id="btn-cerrar-caso">
+                    <i class="bi bi-lock-fill btn-cerrar-caso-action__icon" aria-hidden="true"></i>
+                    <span>Cerrar caso</span>
+                  </button>
+                  <button type="button" class="btn-anular-caso" id="btn-anular-caso">
+                    <i class="bi bi-x-lg btn-anular-caso__icon" aria-hidden="true"></i>
+                    <span>Anular caso</span>
+                  </button>
+                </div>
+              </section>
+            </aside>
+          </div>
+
+        </article>
+
+        <section id="case-not-found" class="case-not-found is-hidden" role="alert">
+          <div class="empty-box">
+            <div class="empty-icon" aria-hidden="true"><i class="bi bi-exclamation-triangle"></i></div>
+            <p class="empty-title">Caso no encontrado</p>
+            <p class="empty-subtitle">Seleccione un caso desde la bandeja para ver su detalle.</p>
+            <a href="inbox.html" class="btn btn-cerrar-caso btn-sm">Ir a la bandeja</a>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="app-toast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header">
+        <i class="bi bi-check-circle-fill text-success me-2" id="toast-icon" aria-hidden="true"></i>
+        <strong class="me-auto">Gestión PQRS</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+      <div class="toast-body" id="toast-message"></div>
+    </div>
+  </div>
+
+  <div id="reassign-modal-overlay" class="reassign-modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="reassign-modal-title">
+    <div class="reassign-modal">
+      <header class="reassign-modal__header">
+        <div class="reassign-modal__header-text">
+          <h2 class="reassign-modal__title" id="reassign-modal-title">Reasignar Caso</h2>
+          <p class="reassign-modal__subtitle">
+            Transfiera la responsabilidad del caso
+            <strong class="reassign-modal__radicado" id="reassign-modal-radicado">FPQRS-2026-04779</strong>
+            a otro operador activo
+          </p>
+        </div>
+        <button type="button" class="reassign-modal__close" id="reassign-modal-close" aria-label="Cerrar modal">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </header>
+
+      <div class="reassign-modal__body">
+        <div class="reassign-current">
+          <div class="reassign-current__avatar" id="reassign-current-avatar" aria-hidden="true">RM</div>
+          <div class="reassign-current__info">
+            <span class="reassign-current__label">Responsable actual</span>
+            <span class="reassign-current__name" id="reassign-current-name">Rodrigo Esteban Muñoz</span>
+            <span class="reassign-current__role" id="reassign-current-role">Analista de Pagos Electrónicos · Operaciones Financieras</span>
+          </div>
+        </div>
+
+        <div class="reassign-field">
+          <label class="reassign-field__label" for="reassign-search">
+            Nuevo operador responsable <span class="reassign-field__required" aria-hidden="true">*</span>
+          </label>
+          <div class="reassign-search">
+            <i class="bi bi-search reassign-search__icon" aria-hidden="true"></i>
+            <input
+              type="search"
+              class="reassign-search__input"
+              id="reassign-search"
+              placeholder="Buscar por nombre, área o cargo..."
+              autocomplete="off"
+            >
+          </div>
+        </div>
+
+        <div class="reassign-operators-list" id="reassign-operators-list" role="listbox" aria-label="Operadores disponibles"></div>
+
+        <div class="reassign-field">
+          <label class="reassign-field__label" for="reassign-comment">Comentario de reasignación (opcional)</label>
+          <p class="reassign-field__hint">Indique el motivo o contexto de la transferencia para el historial del caso.</p>
+          <textarea
+            class="reassign-textarea"
+            id="reassign-comment"
+            rows="2"
+            placeholder="Ej: Caso escalado por vencimiento de SLA. Se transfiere para gestión prioritaria."
+          ></textarea>
+        </div>
+
+        <div class="reassign-notice" role="note">
+          <i class="bi bi-envelope reassign-notice__icon" aria-hidden="true"></i>
+          <div class="reassign-notice__text">
+            <strong class="reassign-notice__title">Notificación automática al nuevo responsable</strong>
+            <p class="reassign-notice__desc">
+              Se enviará un correo electrónico al operador seleccionado con el resumen del caso, la prioridad actual y los datos de contacto del asociado.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="reassign-modal__footer">
+        <button type="button" class="reassign-btn reassign-btn--cancel" id="reassign-modal-cancel">Cancelar</button>
+        <button type="button" class="reassign-btn reassign-btn--confirm" id="reassign-modal-confirm" disabled>
+          <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+          Confirmar Reasignación
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <div id="prioridad-modal-overlay" class="prioridad-modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="prioridad-modal-title">
+    <div class="prioridad-modal">
+      <header class="prioridad-modal__header">
+        <div class="prioridad-modal__header-text">
+          <h2 class="prioridad-modal__title" id="prioridad-modal-title">Cambiar Prioridad</h2>
+          <p class="prioridad-modal__subtitle">
+            Solo prioridades permitidas para esta categoría. El SLA se recalculará.
+          </p>
+        </div>
+        <button type="button" class="prioridad-modal__close" id="prioridad-modal-close" aria-label="Cerrar modal">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </header>
+
+      <div class="prioridad-modal__body">
+        <div class="prioridad-modal__field">
+          <label class="prioridad-modal__label" id="prioridad-modal-nueva-label">
+            Nueva prioridad <span class="prioridad-modal__required" aria-hidden="true">*</span>
+          </label>
+          <div class="prioridad-radio-list" role="radiogroup" aria-labelledby="prioridad-modal-nueva-label">
+            <label class="prioridad-radio-row" data-prioridad="normal">
+              <input type="radio" class="prioridad-radio-row__input" name="nueva-prioridad" value="normal">
+              <span class="prioridad-radio-row__main">
+                <span class="prioridad-badge prioridad-badge--normal">Normal</span>
+                <span class="prioridad-radio-row__hint">(predeterminada)</span>
+              </span>
+              <span class="prioridad-radio-row__sla">24h SLA</span>
+            </label>
+            <label class="prioridad-radio-row" data-prioridad="alta">
+              <input type="radio" class="prioridad-radio-row__input" name="nueva-prioridad" value="alta">
+              <span class="prioridad-radio-row__main">
+                <span class="prioridad-badge prioridad-badge--alta">Alta</span>
+              </span>
+              <span class="prioridad-radio-row__sla">8h SLA</span>
+            </label>
+            <label class="prioridad-radio-row is-selected" data-prioridad="critica">
+              <input type="radio" class="prioridad-radio-row__input" name="nueva-prioridad" value="critica" checked>
+              <span class="prioridad-radio-row__main">
+                <span class="prioridad-badge prioridad-badge--critica">Crítica</span>
+              </span>
+              <span class="prioridad-radio-row__sla">4h SLA</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="prioridad-modal__field">
+          <label class="prioridad-modal__label" for="prioridad-motivo-input" id="prioridad-modal-motivo-label">
+            Motivo del cambio <span class="prioridad-modal__required" aria-hidden="true">*</span>
+          </label>
+          <textarea
+            class="prioridad-modal__textarea"
+            id="prioridad-motivo-input"
+            rows="3"
+            placeholder="Justifique el cambio de prioridad..."
+          ></textarea>
+        </div>
+      </div>
+
+      <footer class="prioridad-modal__footer">
+        <button type="button" class="prioridad-btn prioridad-btn--cancel" id="prioridad-modal-cancel">Cancelar</button>
+        <button type="button" class="prioridad-btn prioridad-btn--confirm" id="prioridad-modal-confirm">Cambiar prioridad</button>
+      </footer>
+    </div>
+  </div>
+
+  <div id="cerrar-caso-modal-overlay" class="cerrar-caso-modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="cerrar-caso-modal-title">
+    <div class="cerrar-caso-modal">
+      <header class="cerrar-caso-modal__header">
+        <div class="cerrar-caso-modal__header-text">
+          <h2 class="cerrar-caso-modal__title" id="cerrar-caso-modal-title">Cerrar Caso</h2>
+          <p class="cerrar-caso-modal__subtitle">Complete los campos obligatorios y opcionales para cerrar el caso</p>
+        </div>
+        <button type="button" class="cerrar-caso-modal__close" id="cerrar-caso-modal-close" aria-label="Cerrar modal">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </header>
+
+      <div class="cerrar-caso-modal__body">
+        <div class="cerrar-caso-audit-banner" role="note">
+          <i class="bi bi-shield-check cerrar-caso-audit-banner__icon" aria-hidden="true"></i>
+          <div class="cerrar-caso-audit-banner__content">
+            <p class="cerrar-caso-audit-banner__title">DATOS DE AUDITORÍA — SE GUARDARÁN AUTOMÁTICAMENTE</p>
+            <ul class="cerrar-caso-audit-banner__list">
+              <li class="cerrar-caso-audit-banner__item">
+                <i class="bi bi-person-fill" aria-hidden="true"></i>
+                <span>Usuario: <strong id="cerrar-caso-audit-user">Rodrigo Esteban Muñoz</strong></span>
+              </li>
+              <li class="cerrar-caso-audit-banner__item">
+                <i class="bi bi-clock-fill" aria-hidden="true"></i>
+                <span>Fecha/hora: <strong id="cerrar-caso-audit-datetime">Se registrará al confirmar</strong></span>
+              </li>
+              <li class="cerrar-caso-audit-banner__item">
+                <i class="bi bi-globe2" aria-hidden="true"></i>
+                <span>IP de cierre: <strong id="cerrar-caso-audit-ip">179.51.118.141</strong></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cerrar-caso-section-label cerrar-caso-section-label--required">
+          <span class="cerrar-caso-section-label__dot" aria-hidden="true"></span>
+          CAMPOS OBLIGATORIOS
+        </div>
+
+        <div class="cerrar-caso-field">
+          <label class="cerrar-caso-field__label" for="cerrar-caso-tipo-causa">
+            Tipo de causa <span class="cerrar-caso-field__required" aria-hidden="true">*</span>
+          </label>
+          <p class="cerrar-caso-field__hint">Causas disponibles para la categoría de este caso</p>
+          <select class="cerrar-caso-select" id="cerrar-caso-tipo-causa" required>
+            <option value="">Seleccionar causa...</option>
+          </select>
+        </div>
+
+        <div class="cerrar-caso-field">
+          <label class="cerrar-caso-field__label" for="cerrar-caso-tipo-solucion">
+            Tipo de solución <span class="cerrar-caso-field__required" aria-hidden="true">*</span>
+          </label>
+          <p class="cerrar-caso-field__hint">Soluciones disponibles para la categoría de este caso</p>
+          <select class="cerrar-caso-select" id="cerrar-caso-tipo-solucion" required>
+            <option value="">Seleccionar solución...</option>
+          </select>
+        </div>
+
+        <div class="cerrar-caso-field">
+          <label class="cerrar-caso-field__label" for="cerrar-caso-respuesta-final">
+            Respuesta final al asociado <span class="cerrar-caso-field__required" aria-hidden="true">*</span>
+          </label>
+          <p class="cerrar-caso-field__hint">Este texto será visible para el asociado al cerrar el caso</p>
+          <textarea
+            class="cerrar-caso-textarea"
+            id="cerrar-caso-respuesta-final"
+            rows="4"
+            placeholder="Estimado asociado, en respuesta a su solicitud le informamos que..."
+          ></textarea>
+        </div>
+
+        <hr class="cerrar-caso-divider" aria-hidden="true">
+
+        <div class="cerrar-caso-section-label cerrar-caso-section-label--optional">
+          <span class="cerrar-caso-section-label__dot" aria-hidden="true"></span>
+          CAMPOS OPCIONALES
+        </div>
+
+        <div class="cerrar-caso-field">
+          <label class="cerrar-caso-field__label" for="cerrar-caso-explicacion-causa">Explicación detallada de la causa</label>
+          <textarea
+            class="cerrar-caso-textarea"
+            id="cerrar-caso-explicacion-causa"
+            rows="3"
+            placeholder="Describa en detalle la causa identificada del caso..."
+          ></textarea>
+        </div>
+
+        <div class="cerrar-caso-field">
+          <label class="cerrar-caso-field__label" for="cerrar-caso-explicacion-solucion">Explicación detallada de la solución</label>
+          <textarea
+            class="cerrar-caso-textarea"
+            id="cerrar-caso-explicacion-solucion"
+            rows="3"
+            placeholder="Describa en detalle la solución aplicada al caso..."
+          ></textarea>
+        </div>
+
+        <div class="cerrar-caso-field">
+          <label class="cerrar-caso-field__label" for="cerrar-caso-file-input">Adjuntos de cierre para el asociado</label>
+          <p class="cerrar-caso-field__hint">Los archivos cargados serán visibles para el asociado con tipo de documento &quot;Cierre&quot;</p>
+          <div class="cerrar-caso-dropzone" id="cerrar-caso-dropzone" role="button" tabindex="0" aria-label="Seleccionar o arrastrar archivos de cierre">
+            <i class="bi bi-paperclip cerrar-caso-dropzone__icon" aria-hidden="true"></i>
+            <p class="cerrar-caso-dropzone__title">Haga clic para seleccionar archivos o arrastre aquí</p>
+            <p class="cerrar-caso-dropzone__detail">PDF, Word, Excel, imágenes — múltiples archivos permitidos</p>
+            <input type="file" class="cerrar-caso-file-input" id="cerrar-caso-file-input" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg,.webp">
+          </div>
+          <ul class="cerrar-caso-file-list hidden" id="cerrar-caso-file-list" aria-live="polite"></ul>
+        </div>
+      </div>
+
+      <footer class="cerrar-caso-modal__footer">
+        <button type="button" class="cerrar-caso-btn cerrar-caso-btn--cancel" id="cerrar-caso-modal-cancel">Cancelar</button>
+        <button type="button" class="cerrar-caso-btn cerrar-caso-btn--confirm" id="cerrar-caso-modal-confirm">Cerrar caso</button>
+      </footer>
+    </div>
+  </div>
+
+  <div id="modal-anular-caso" class="anular-caso-modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="anular-caso-modal-title">
+    <div class="anular-caso-modal">
+      <header class="anular-caso-modal__header">
+        <div class="anular-caso-modal__header-text">
+          <h2 class="anular-caso-modal__title" id="anular-caso-modal-title">Anular Caso</h2>
+          <p class="anular-caso-modal__subtitle">Esta acción no se puede deshacer</p>
+        </div>
+        <button type="button" class="anular-caso-modal__close" id="anular-caso-modal-close" aria-label="Cerrar modal">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </header>
+
+      <div class="anular-caso-modal__header-divider" aria-hidden="true"></div>
+
+      <div class="anular-caso-modal__body">
+        <div class="anular-caso-modal__alert-icon" aria-hidden="true">
+          <i class="bi bi-x-lg"></i>
+        </div>
+        <div class="anular-caso-modal__message">
+          <h3 class="anular-caso-modal__message-title">¿Estás seguro de anular este caso?</h3>
+          <p class="anular-caso-modal__message-text">
+            El caso <strong class="anular-caso-modal__radicado" id="anular-caso-modal-radicado">FPQRS-2026-04779</strong>
+            será marcado como anulado. Esta acción quedará registrada en el historial y no podrá revertirse.
+          </p>
+        </div>
+      </div>
+
+      <footer class="anular-caso-modal__footer">
+        <button type="button" class="anular-caso-btn anular-caso-btn--cancel" id="anular-caso-modal-cancel">Cancelar</button>
+        <button type="button" class="anular-caso-btn anular-caso-btn--confirm" id="anular-caso-modal-confirm">Anular caso</button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/data/admin-catalogs.seed.js"></script>
+  <script src="../assets/js/data/inbox-cases.seed.js"></script>
+  <script src="../assets/js/data/case-detail-records.seed.js"></script>
+  <script src="../assets/js/services/storage.service.js"></script>
+  <script src="../assets/js/services/auth.service.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/modules/case-detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Analítica de casos - Gestión PQRS SCKsystems">
+  <title>Analítica de Casos | Gestión PQRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/components.css" rel="stylesheet">
+  <link href="../assets/css/pages.css" rel="stylesheet">
+  <link href="../assets/css/responsive.css" rel="stylesheet">
+</head>
+<body class="page-app page-analytics">
+
+  <div class="app-layout">
+    <div id="sidebar-container"></div>
+
+    <main class="app-main" role="main">
+      <div id="navbar-container"></div>
+
+      <div class="app-content analytics-dashboard">
+
+        <header class="analytics-page-header">
+          <div class="analytics-page-header__intro">
+            <h1 class="analytics-page-title">Analítica de Casos</h1>
+            <p class="analytics-page-subtitle">Tendencias, cumplimiento SLA, carga operativa y tiempos de resolución</p>
+          </div>
+
+          <div class="analytics-filters" id="analytics-filters" aria-label="Filtros de rango de tiempo">
+            <div class="analytics-range-toggle" id="analytics-range-toggle" role="group" aria-label="Rango de días"></div>
+            <div class="analytics-date-filters">
+              <input
+                type="date"
+                class="analytics-date-input"
+                id="analytics-date-start"
+                aria-label="Fecha inicio"
+              >
+              <span class="analytics-date-separator" aria-hidden="true">—</span>
+              <input
+                type="date"
+                class="analytics-date-input"
+                id="analytics-date-end"
+                aria-label="Fecha fin"
+              >
+              <button type="button" class="analytics-apply-btn" id="analytics-apply-btn">Aplicar</button>
+            </div>
+          </div>
+        </header>
+
+        <section class="analytics-kpi-row" id="analytics-kpi-row" aria-label="Métricas principales"></section>
+
+        <section class="analytics-cards-grid" aria-label="Gráficos y análisis operativo">
+          <article class="analytics-chart-card">
+            <h2 class="analytics-chart-card__title" id="analytics-volume-title">Tendencia de Volumen de Casos</h2>
+            <p class="analytics-chart-card__subtitle" id="analytics-volume-subtitle">Casos radicados vs. cerrados por período</p>
+            <div class="analytics-chart-card__canvas-wrap">
+              <canvas id="chart-analytics-volume" aria-label="Gráfico de tendencia de volumen de casos" role="img"></canvas>
+            </div>
+          </article>
+
+          <article class="analytics-chart-card">
+            <h2 class="analytics-chart-card__title" id="analytics-sla-title">Cumplimiento SLA en el Tiempo</h2>
+            <p class="analytics-chart-card__subtitle" id="analytics-sla-subtitle">% de casos cerrados dentro del SLA por período</p>
+            <div class="analytics-chart-card__canvas-wrap">
+              <canvas id="chart-analytics-sla" aria-label="Gráfico de cumplimiento SLA en el tiempo" role="img"></canvas>
+            </div>
+          </article>
+
+          <article class="analytics-chart-card">
+            <h2 class="analytics-chart-card__title" id="analytics-resolution-title">Analítica de Tiempos de Resolución</h2>
+            <p class="analytics-chart-card__subtitle" id="analytics-resolution-subtitle">Tiempo promedio, mínimo y máximo de resolución (horas)</p>
+            <div class="analytics-chart-card__canvas-wrap">
+              <canvas id="chart-analytics-resolution" aria-label="Gráfico de tiempos de resolución" role="img"></canvas>
+            </div>
+          </article>
+
+          <article class="analytics-table-card" aria-label="Mapa de carga por operador">
+            <h2 class="analytics-chart-card__title" id="analytics-operator-title">Mapa de Carga por Operador</h2>
+            <p class="analytics-chart-card__subtitle" id="analytics-operator-subtitle">Distribución de casos radicados, cerrados y vencidos por operador</p>
+            <div class="analytics-intensity-legend" id="analytics-intensity-legend" aria-label="Escala de intensidad de radicados"></div>
+            <div class="analytics-table-wrap">
+              <table class="analytics-operator-table" id="analytics-operator-table">
+                <thead id="analytics-operator-thead"></thead>
+                <tbody id="analytics-operator-tbody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="../assets/js/services/storage.service.js"></script>
+  <script src="../assets/js/services/auth.service.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/modules/analytics.js"></script>
+</body>
+</html>

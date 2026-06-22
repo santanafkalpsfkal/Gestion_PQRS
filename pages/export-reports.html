@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exportación de reportes - Gestión PQRS SCKsystems">
+  <title>Exportación de Reportes | Gestión PQRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/components.css" rel="stylesheet">
+  <link href="../assets/css/pages.css" rel="stylesheet">
+  <link href="../assets/css/responsive.css" rel="stylesheet">
+</head>
+<body class="page-app page-export">
+
+  <div class="app-layout">
+    <div id="sidebar-container"></div>
+
+    <main class="app-main" role="main">
+      <div id="navbar-container"></div>
+
+      <div class="app-content export-dashboard">
+
+        <header class="export-page-header">
+          <div class="export-page-header__intro">
+            <h1 class="export-page-title">Exportación de Reportes</h1>
+            <p class="export-page-subtitle">Genera reportes descargables en CSV, Excel o PDF con formato institucional</p>
+          </div>
+          <span class="export-date-badge" id="export-date-badge">Datos al 07/05/2026</span>
+        </header>
+
+        <section class="export-tabs-row" aria-label="Módulos de exportación">
+          <div class="export-tabs-grid" id="export-tabs" role="tablist"></div>
+        </section>
+
+        <section class="export-main-layout" aria-label="Contenido y formato de exportación">
+          <div class="export-content-panel" aria-label="Filtros y vista previa">
+            <article class="export-panel export-panel--inbox is-active" id="export-inbox-panel" data-export-panel="inbox" role="tabpanel" aria-labelledby="export-tab-inbox">
+              <div class="export-panel__filters-head">
+                <div class="export-panel__filters-title-wrap">
+                  <i class="bi bi-funnel export-panel__filters-icon" aria-hidden="true"></i>
+                  <h2 class="export-panel__filters-title" id="export-inbox-filters-title">Filtros de Bandeja</h2>
+                </div>
+                <span class="export-panel__count-badge" id="export-inbox-count">205 casos</span>
+              </div>
+              <div class="export-panel__filters-block">
+                <div class="export-filters-grid export-filters-grid--inbox" id="export-inbox-filters" aria-label="Filtros de bandeja de casos"></div>
+              </div>
+              <div class="export-panel__preview-block">
+                <div class="export-preview-head">
+                  <h3 class="export-preview-heading" id="export-inbox-preview-title">Vista previa — 205 casos</h3>
+                  <span class="export-preview-badge">Primeros 10</span>
+                </div>
+                <div class="export-preview-wrap export-preview-wrap--scroll">
+                  <table class="export-preview-table" id="export-inbox-table">
+                    <thead id="export-inbox-thead"></thead>
+                    <tbody id="export-inbox-tbody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </article>
+
+            <article class="export-panel export-panel--detail" id="export-detail-panel" data-export-panel="detail" role="tabpanel" aria-labelledby="export-tab-detail" hidden>
+              <div class="export-panel__filters-head">
+                <div class="export-panel__filters-title-wrap">
+                  <i class="bi bi-eye export-panel__filters-icon" aria-hidden="true"></i>
+                  <h2 class="export-panel__filters-title" id="export-detail-title">Seleccionar Caso</h2>
+                </div>
+              </div>
+
+              <div class="export-detail-select-block">
+                <label class="export-detail-select-label" for="export-case-select">Caso a exportar</label>
+                <div class="export-case-select-wrap">
+                  <select class="export-case-select" id="export-case-select" aria-label="Caso a exportar"></select>
+                  <i class="bi bi-chevron-down export-case-select__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="export-case-sheet" id="export-case-sheet" aria-label="Detalles del caso seleccionado"></div>
+
+              <div class="export-case-sheet__divider" aria-hidden="true"></div>
+
+              <div class="export-include-section">
+                <h3 class="export-include-title">Incluye en el reporte:</h3>
+                <ul class="export-include-tags" id="export-include-list" aria-label="Elementos incluidos en el reporte"></ul>
+              </div>
+            </article>
+
+            <article class="export-panel export-panel--audit" id="export-audit-panel" data-export-panel="audit" role="tabpanel" aria-labelledby="export-tab-audit" hidden>
+              <div class="export-panel__filters-head">
+                <div class="export-panel__filters-title-wrap">
+                  <i class="bi bi-shield-check export-panel__filters-icon" aria-hidden="true"></i>
+                  <h2 class="export-panel__filters-title" id="export-audit-filters-title">Filtros de Auditoría</h2>
+                </div>
+                <span class="export-panel__count-badge" id="export-audit-count">18 eventos</span>
+              </div>
+              <div class="export-panel__filters-block">
+                <div class="export-filters-grid export-filters-grid--audit" id="export-audit-filters" aria-label="Filtros de auditoría"></div>
+              </div>
+              <div class="export-panel__preview-block">
+                <div class="export-preview-head">
+                  <h3 class="export-preview-heading" id="export-audit-preview-title">Vista previa — 18 eventos</h3>
+                  <span class="export-preview-badge" id="export-audit-preview-badge">Primeros 8</span>
+                </div>
+                <div class="export-preview-wrap export-preview-wrap--scroll-y">
+                  <table class="export-preview-table" id="export-audit-table">
+                    <thead id="export-audit-thead"></thead>
+                    <tbody id="export-audit-tbody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="export-format-sidebar" aria-label="Formato y acciones de exportación">
+            <div class="export-sidebar-stack">
+              <article class="export-sidebar-card export-sidebar-card--format">
+                <h2 class="export-sidebar-card__title">Formato de exportación</h2>
+                <div class="export-format-cards" id="export-formats" role="group" aria-label="Seleccionar formato de exportación"></div>
+              </article>
+
+              <article class="export-sidebar-card export-sidebar-card--summary">
+                <h2 class="export-sidebar-card__title">Resumen del reporte</h2>
+                <div class="export-report-summary" id="export-summary" aria-live="polite"></div>
+              </article>
+
+              <button type="button" class="export-button" id="export-main-btn">
+                <i class="bi bi-download" aria-hidden="true"></i>
+                <span id="export-main-btn-text">Exportar 205 registros</span>
+              </button>
+
+              <div class="export-confidential-note" role="note">
+                <i class="bi bi-exclamation-triangle export-confidential-note__icon" aria-hidden="true"></i>
+                <p class="export-confidential-note__text">
+                  Los reportes exportados son documentos confidenciales para uso interno. Cumple con los requisitos de trazabilidad de la SFC.
+                </p>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/services/storage.service.js"></script>
+  <script src="../assets/js/services/auth.service.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/modules/export-reports.js"></script>
+</body>
+</html>

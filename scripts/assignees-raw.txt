@@ -1,0 +1,32 @@
+Valentina Ospina Ríos|Coordinadora de Atención al Asociado|Servicio al Asociado|v.ospina@cooperativa.com.co
+Carlos Andrés Moreno|Analista de Crédito Senior|Cartera y Crédito|c.moreno@cooperativa.com.co
+Luisa Fernanda Vargas|Especialista Canales Digitales|Tecnología e Innovación|l.vargas@cooperativa.com.co
+Jorge Iván Castillo|Jefe de Operaciones Financieras|Operaciones Financieras|j.castillo@cooperativa.com.co
+Marcela Suárez Peña|Analista de Ahorro y Captación|Captación y Ahorro|m.suarez@cooperativa.com.co
+Andrés Felipe Gómez|Gestor de Reclamaciones|Gestión de Reclamos|a.gomez@cooperativa.com.co
+Diana Carolina Ríos|Analista de Cartera|Cartera y Crédito|d.rios@cooperativa.com.co
+Felipe Augusto Bermúdez|Especialista en Seguros|Seguros y Protección|f.bermudez@cooperativa.com.co
+Natalia Johanna Pardo|Analista de Cumplimiento|Cumplimiento y Control|n.pardo@cooperativa.com.co
+Sebastián Arango Vélez|Desarrollador de Aplicaciones|Tecnología e Innovación|s.arango@cooperativa.com.co
+Paola Andrea Cifuentes|Asesora Comercial Senior|Comercial|p.cifuentes@cooperativa.com.co
+Mauricio León Salcedo|Jefe de Tesorería|Tesorería|m.leon@cooperativa.com.co
+Adriana Milena Cortés|Analista de Riesgo Crediticio|Riesgo|a.cortes@cooperativa.com.co
+Hernando José Pedraza|Coordinador de Oficinas|Red de Oficinas|h.pedraza@cooperativa.com.co
+Claudia Esperanza Niño|Especialista en Centrales de Riesgo|Riesgo|c.nino@cooperativa.com.co
+Rodrigo Esteban Muñoz|Analista de Pagos Electrónicos|Operaciones Financieras|r.munoz@cooperativa.com.co
+Ximena Patricia Lozano|Gestora de Educación Financiera|Educación Cooperativa|x.lozano@cooperativa.com.co
+Camilo Ernesto Herrera|Analista de Inversiones|Inversiones|c.herrera@cooperativa.com.co
+Yolanda Beatriz Soto|Coordinadora de Cumplimiento|Cumplimiento y Control|y.soto@cooperativa.com.co
+Gustavo Adolfo Ramírez|Jefe de Sistemas|Tecnología e Innovación|g.ramirez@cooperativa.com.co
+Liliana Marcela Torres|Analista de Nómina|Recursos Humanos|l.torres@cooperativa.com.co
+Oswaldo Enrique Pineda|Asesor Jurídico|Jurídica|o.pineda@cooperativa.com.co
+Beatriz Elena Cardona|Analista de Contabilidad|Contabilidad|b.cardona@cooperativa.com.co
+Jairo Alfonso Medina|Coordinador de Seguridad Informática|Seguridad Informática|j.medina@cooperativa.com.co
+Esperanza del Carmen Ruiz|Analista de Cobranza|Cartera y Crédito|e.ruiz@cooperativa.com.co
+Fabio Alejandro Quintero|Especialista en Crédito Empresarial|Cartera y Crédito|f.quintero@cooperativa.com.co
+Mónica Alejandra Vega|Analista de Seguros de Vida|Seguros y Protección|mo.vega@cooperativa.com.co
+Iván Darío Zapata|Coordinador de Canales Alternos|Tecnología e Innovación|i.zapata@cooperativa.com.co
+Patricia Inés Agudelo|Analista de Servicio al Asociado|Servicio al Asociado|p.agudelo@cooperativa.com.co
+Álvaro Hernán Castaño|Jefe de Auditoría Interna|Auditoría|a.castano@cooperativa.com.co
+Nohora Cecilia Bernal|Analista de Crédito Vivienda|Cartera y Crédito|n.bernal@cooperativa.com.co
+Germán Augusto Salazar|Especialista en Portafolio|Inversiones|g.salazar@cooperativa.com.co

@@ -1,0 +1,6 @@
+[
+  { "id": "tid-001", "codigo": "CC", "nombre": "Cédula de Ciudadanía", "estado": "activo" },
+  { "id": "tid-002", "codigo": "CE", "nombre": "Cédula de Extranjería", "estado": "activo" },
+  { "id": "tid-003", "codigo": "NIT", "nombre": "NIT", "estado": "activo" },
+  { "id": "tid-004", "codigo": "PA", "nombre": "Pasaporte", "estado": "activo" }
+]

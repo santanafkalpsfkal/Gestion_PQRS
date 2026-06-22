@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Métricas y rendimiento - Gestión PQRS SCKsystems">
+  <title>Métricas y Rendimiento | Gestión PQRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/components.css" rel="stylesheet">
+  <link href="../assets/css/pages.css" rel="stylesheet">
+  <link href="../assets/css/responsive.css" rel="stylesheet">
+</head>
+<body class="page-app page-metrics">
+
+  <div class="app-layout">
+    <div id="sidebar-container"></div>
+
+    <main class="app-main" role="main">
+      <div id="navbar-container"></div>
+
+      <div class="app-content metrics-dashboard">
+
+        <header class="metrics-page-header">
+          <div class="metrics-page-header__left">
+            <i class="bi bi-bar-chart-line metrics-page-header__icon" aria-hidden="true"></i>
+            <div class="metrics-page-title-block">
+              <h1 class="metrics-page-title">Métricas y Rendimiento</h1>
+              <p class="metrics-page-subtitle">Indicadores operativos del sistema FPQRS</p>
+            </div>
+          </div>
+          <div class="metrics-period-toggle" id="metrics-period-toggle" role="group" aria-label="Seleccionar período"></div>
+        </header>
+
+        <section class="metrics-kpi-grid" id="metrics-kpi-grid" aria-label="Indicadores clave de rendimiento"></section>
+
+        <section class="metrics-charts-grid" aria-label="Gráficos de métricas">
+          <article class="metrics-chart-card">
+            <div class="metrics-chart-card__head">
+              <div>
+                <h2 class="metrics-chart-card__title" id="volume-chart-title">Tendencia de Volumen</h2>
+                <p class="metrics-chart-card__subtitle" id="volume-chart-subtitle">Casos radicados vs cerrados</p>
+              </div>
+              <span class="metrics-chart-card__period" id="volume-chart-period">Últimas 7 semanas</span>
+            </div>
+            <div class="metrics-chart-card__canvas-wrap">
+              <canvas id="chart-volume-trend" aria-label="Gráfico de tendencia de volumen" role="img"></canvas>
+            </div>
+          </article>
+
+          <article class="metrics-chart-card">
+            <div class="metrics-chart-card__head">
+              <div>
+                <h2 class="metrics-chart-card__title">Cumplimiento SLA por Prioridad</h2>
+                <p class="metrics-chart-card__subtitle">% de casos cerrados dentro del SLA</p>
+              </div>
+            </div>
+            <div class="metrics-chart-card__canvas-wrap">
+              <canvas id="chart-sla-priority" aria-label="Gráfico de cumplimiento SLA por prioridad" role="img"></canvas>
+            </div>
+          </article>
+        </section>
+
+        <section class="metrics-middle-grid" aria-label="Productividad y distribución por tipo">
+          <article class="metrics-middle-card">
+            <h2 class="metrics-middle-card__title" id="metrics-productivity-title">Productividad por Operador</h2>
+            <p class="metrics-middle-card__subtitle" id="metrics-productivity-subtitle">Casos cerrados y en gestión por responsable</p>
+            <div class="metrics-middle-card__body">
+              <div class="metrics-middle-card__canvas-wrap">
+                <canvas id="chart-operator-productivity" aria-label="Gráfico de productividad por operador" role="img"></canvas>
+              </div>
+            </div>
+          </article>
+
+          <article class="metrics-middle-card metrics-middle-card--donut">
+            <h2 class="metrics-middle-card__title" id="metrics-type-title">Distribución por Tipo</h2>
+            <p class="metrics-middle-card__subtitle" id="metrics-type-subtitle">Total de casos por tipo FPQRS</p>
+            <div class="metrics-middle-card__body metrics-donut-layout">
+              <ul class="metrics-type-legend" id="metrics-type-legend" role="list"></ul>
+              <div class="metrics-donut-wrap">
+                <canvas id="chart-type-distribution" aria-label="Gráfico de distribución por tipo FPQRS" role="img"></canvas>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="metrics-bottom-grid" aria-label="Análisis detallado de métricas">
+          <article class="metrics-panel-card" id="metrics-state-panel">
+            <h2 class="metrics-panel-card__title" id="metrics-state-title">Distribución por Estado</h2>
+            <p class="metrics-panel-card__subtitle" id="metrics-state-subtitle">Casos activos por estado actual</p>
+            <div class="metrics-state-list" id="metrics-state-list" role="list"></div>
+          </article>
+
+          <article class="metrics-panel-card">
+            <h2 class="metrics-panel-card__title" id="metrics-resolution-title">Tiempo de Resolución</h2>
+            <p class="metrics-panel-card__subtitle" id="metrics-resolution-subtitle">Horas promedio por período</p>
+            <div class="metrics-panel-card__canvas-wrap metrics-panel-card__canvas-wrap--compact">
+              <canvas id="chart-resolution-time" aria-label="Gráfico de tiempo de resolución" role="img"></canvas>
+            </div>
+          </article>
+
+          <article class="metrics-panel-card metrics-bottom-grid__full" id="metrics-operator-panel">
+            <h2 class="metrics-panel-card__title" id="metrics-operator-title">Resumen por Operador</h2>
+            <p class="metrics-panel-card__subtitle" id="metrics-operator-subtitle">Detalle de gestión por responsable</p>
+            <div class="metrics-table-wrap">
+              <table class="metrics-operator-table" id="metrics-operator-table">
+                <thead id="metrics-operator-thead"></thead>
+                <tbody id="metrics-operator-tbody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="../assets/js/services/storage.service.js"></script>
+  <script src="../assets/js/services/auth.service.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/modules/metrics.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[
+  { "id": "cst-001", "nombre": "Radicado", "es_estado_final": false, "color_badge": "blue", "estado": "activo" },
+  { "id": "cst-002", "nombre": "Asignado", "es_estado_final": false, "color_badge": "purple", "estado": "activo" },
+  { "id": "cst-003", "nombre": "En Gestión", "es_estado_final": false, "color_badge": "orange", "estado": "activo" },
+  { "id": "cst-004", "nombre": "Pendiente de Información", "es_estado_final": false, "color_badge": "yellow", "estado": "activo" },
+  { "id": "cst-005", "nombre": "Respondido", "es_estado_final": false, "color_badge": "teal", "estado": "activo" },
+  { "id": "cst-006", "nombre": "Cerrado", "es_estado_final": true, "color_badge": "slate", "estado": "activo" },
+  { "id": "cst-007", "nombre": "Reabierto", "es_estado_final": false, "color_badge": "pink", "estado": "activo" },
+  { "id": "cst-008", "nombre": "Anulado", "es_estado_final": true, "color_badge": "slate", "estado": "activo" }
+]

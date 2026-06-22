@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "sub-adm-001",
+    "nombre": "Descuento no reconocido en cuota",
+    "categoria": "Crédito de Consumo",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-002",
+    "nombre": "Certificado de crédito vigente",
+    "categoria": "Crédito de Consumo",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-003",
+    "nombre": "Liquidación anticipada de crédito",
+    "categoria": "Crédito de Consumo",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-004",
+    "nombre": "Error en tasa de interés aplicada",
+    "categoria": "Crédito de Consumo",
+    "responsable": "Diana Carolina Ríos",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-005",
+    "nombre": "Cobro de seguro no autorizado",
+    "categoria": "Crédito de Consumo",
+    "responsable": "Felipe Augusto Bermúdez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-006",
+    "nombre": "Solicitud de refinanciación",
+    "categoria": "Crédito de Consumo",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-007",
+    "nombre": "Tabla de amortización",
+    "categoria": "Crédito de Consumo",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-008",
+    "nombre": "Estudio de crédito vivienda",
+    "categoria": "Crédito de Vivienda",
+    "responsable": "Nohora Cecilia Bernal",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-009",
+    "nombre": "Demora en desembolso de vivienda",
+    "categoria": "Crédito de Vivienda",
+    "responsable": "Nohora Cecilia Bernal",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-010",
+    "nombre": "Error en amortización hipotecaria",
+    "categoria": "Crédito de Vivienda",
+    "responsable": "Nohora Cecilia Bernal",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-011",
+    "nombre": "Paz y salvo hipotecario",
+    "categoria": "Crédito de Vivienda",
+    "responsable": "Nohora Cecilia Bernal",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-012",
+    "nombre": "Levantamiento de hipoteca",
+    "categoria": "Crédito de Vivienda",
+    "responsable": "Oswaldo Enrique Pineda",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-013",
+    "nombre": "Solicitud de crédito para capital de trabajo",
+    "categoria": "Crédito Empresarial",
+    "responsable": "Fabio Alejandro Quintero",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-014",
+    "nombre": "Demora en aprobación empresarial",
+    "categoria": "Crédito Empresarial",
+    "responsable": "Fabio Alejandro Quintero",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-015",
+    "nombre": "Error en condiciones del crédito empresarial",
+    "categoria": "Crédito Empresarial",
+    "responsable": "Fabio Alejandro Quintero",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-016",
+    "nombre": "Solicitud de crédito educativo",
+    "categoria": "Crédito Educativo",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-017",
+    "nombre": "Demora en desembolso educativo",
+    "categoria": "Crédito Educativo",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-018",
+    "nombre": "Saldo incorrecto en cuenta",
+    "categoria": "Cuenta de Ahorro",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-019",
+    "nombre": "Bloqueo de cuenta de ahorro",
+    "categoria": "Cuenta de Ahorro",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-020",
+    "nombre": "Cobro de cuota de manejo no autorizado",
+    "categoria": "Cuenta de Ahorro",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-021",
+    "nombre": "Movimiento no reconocido en cuenta",
+    "categoria": "Cuenta de Ahorro",
+    "responsable": "Andrés Felipe Gómez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-022",
+    "nombre": "Solicitud de extracto de cuenta",
+    "categoria": "Cuenta de Ahorro",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-023",
+    "nombre": "Apertura de cuenta de ahorro",
+    "categoria": "Cuenta de Ahorro",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-024",
+    "nombre": "Renovación automática no autorizada de CDT",
+    "categoria": "CDT",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-025",
+    "nombre": "Error en tasa de CDT",
+    "categoria": "CDT",
+    "responsable": "Camilo Ernesto Herrera",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-026",
+    "nombre": "Cancelación anticipada de CDT",
+    "categoria": "CDT",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-027",
+    "nombre": "Descuento automático no realizado",
+    "categoria": "Ahorro Programado",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-028",
+    "nombre": "Inconformidad con rendimientos",
+    "categoria": "Ahorro Programado",
+    "responsable": "Camilo Ernesto Herrera",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-029",
+    "nombre": "Cheque devuelto sin justificación",
+    "categoria": "Cuenta Corriente",
+    "responsable": "Jorge Iván Castillo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-030",
+    "nombre": "Error en estado de cuenta corriente",
+    "categoria": "Cuenta Corriente",
+    "responsable": "Jorge Iván Castillo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-031",
+    "nombre": "Error de inicio de sesión en app",
+    "categoria": "App Móvil",
+    "responsable": "Luisa Fernanda Vargas",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-032",
+    "nombre": "Funcionalidad no disponible en app",
+    "categoria": "App Móvil",
+    "responsable": "Luisa Fernanda Vargas",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-033",
+    "nombre": "App no carga o se cierra sola",
+    "categoria": "App Móvil",
+    "responsable": "Sebastián Arango Vélez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-034",
+    "nombre": "Error en notificaciones push",
+    "categoria": "App Móvil",
+    "responsable": "Iván Darío Zapata",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-035",
+    "nombre": "Transacción fallida en app",
+    "categoria": "App Móvil",
+    "responsable": "Luisa Fernanda Vargas",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-036",
+    "nombre": "Sugerencia de nueva funcionalidad en app",
+    "categoria": "App Móvil",
+    "responsable": "Iván Darío Zapata",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-037",
+    "nombre": "No puede ingresar al portal web",
+    "categoria": "Portal Web",
+    "responsable": "Luisa Fernanda Vargas",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-038",
+    "nombre": "Error al descargar documentos en portal",
+    "categoria": "Portal Web",
+    "responsable": "Sebastián Arango Vélez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-039",
+    "nombre": "Información desactualizada en portal",
+    "categoria": "Portal Web",
+    "responsable": "Iván Darío Zapata",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-040",
+    "nombre": "Sugerencia de mejora en portal web",
+    "categoria": "Portal Web",
+    "responsable": "Iván Darío Zapata",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-041",
+    "nombre": "Cajero retuvo tarjeta",
+    "categoria": "Cajero Automático",
+    "responsable": "Jorge Iván Castillo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-042",
+    "nombre": "Retiro no acreditado en cajero",
+    "categoria": "Cajero Automático",
+    "responsable": "Jorge Iván Castillo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-043",
+    "nombre": "Cajero fuera de servicio frecuente",
+    "categoria": "Cajero Automático",
+    "responsable": "Gustavo Adolfo Ramírez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-044",
+    "nombre": "Tiempo de espera excesivo en línea",
+    "categoria": "Banca Telefónica",
+    "responsable": "Valentina Ospina Ríos",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-045",
+    "nombre": "Transacción telefónica no procesada",
+    "categoria": "Banca Telefónica",
+    "responsable": "Jorge Iván Castillo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-046",
+    "nombre": "Tiempo de espera excesivo en oficina",
+    "categoria": "Atención Presencial",
+    "responsable": "Hernando José Pedraza",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-047",
+    "nombre": "Trato inadecuado por parte del asesor",
+    "categoria": "Atención Presencial",
+    "responsable": "Valentina Ospina Ríos",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-048",
+    "nombre": "Información incorrecta suministrada",
+    "categoria": "Atención Presencial",
+    "responsable": "Hernando José Pedraza",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-049",
+    "nombre": "Felicitación por excelente atención",
+    "categoria": "Atención Presencial",
+    "responsable": "Valentina Ospina Ríos",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-050",
+    "nombre": "Demora en trámite de documentos",
+    "categoria": "Atención Presencial",
+    "responsable": "Hernando José Pedraza",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-051",
+    "nombre": "Asesor no resolvió la consulta",
+    "categoria": "Atención Telefónica",
+    "responsable": "Valentina Ospina Ríos",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-052",
+    "nombre": "Llamada cortada sin solución",
+    "categoria": "Atención Telefónica",
+    "responsable": "Valentina Ospina Ríos",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-053",
+    "nombre": "Chat sin respuesta oportuna",
+    "categoria": "Atención Virtual",
+    "responsable": "Patricia Inés Agudelo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-054",
+    "nombre": "Videollamada con problemas técnicos",
+    "categoria": "Atención Virtual",
+    "responsable": "Iván Darío Zapata",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-055",
+    "nombre": "Pago PSE no acreditado en destino",
+    "categoria": "Pago PSE",
+    "responsable": "Rodrigo Esteban Muñoz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-056",
+    "nombre": "Débito PSE doble o duplicado",
+    "categoria": "Pago PSE",
+    "responsable": "Rodrigo Esteban Muñoz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-057",
+    "nombre": "Pago PSE rechazado sin motivo",
+    "categoria": "Pago PSE",
+    "responsable": "Rodrigo Esteban Muñoz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-058",
+    "nombre": "Solicitud de comprobante de pago PSE",
+    "categoria": "Pago PSE",
+    "responsable": "Rodrigo Esteban Muñoz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-059",
+    "nombre": "Transferencia rechazada",
+    "categoria": "Transferencias Nacionales",
+    "responsable": "Jorge Iván Castillo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-060",
+    "nombre": "Transferencia duplicada",
+    "categoria": "Transferencias Nacionales",
+    "responsable": "Jorge Iván Castillo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-061",
+    "nombre": "Transferencia a cuenta equivocada",
+    "categoria": "Transferencias Nacionales",
+    "responsable": "Andrés Felipe Gómez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-062",
+    "nombre": "Demora en acreditación de transferencia",
+    "categoria": "Transferencias Nacionales",
+    "responsable": "Jorge Iván Castillo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-063",
+    "nombre": "Comprobante de transferencia",
+    "categoria": "Transferencias Nacionales",
+    "responsable": "Jorge Iván Castillo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-064",
+    "nombre": "Pago de servicio no registrado",
+    "categoria": "Pago de Servicios Públicos",
+    "responsable": "Rodrigo Esteban Muñoz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-065",
+    "nombre": "Cobro doble de servicio público",
+    "categoria": "Pago de Servicios Públicos",
+    "responsable": "Rodrigo Esteban Muñoz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-066",
+    "nombre": "Débito automático no autorizado",
+    "categoria": "Débito Automático",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-067",
+    "nombre": "Débito automático no ejecutado",
+    "categoria": "Débito Automático",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-068",
+    "nombre": "Cobro de prima no autorizado",
+    "categoria": "Seguro de Vida",
+    "responsable": "Felipe Augusto Bermúdez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-069",
+    "nombre": "Solicitud de información de póliza",
+    "categoria": "Seguro de Vida",
+    "responsable": "Mónica Alejandra Vega",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-070",
+    "nombre": "Reclamación de seguro de vida",
+    "categoria": "Seguro de Vida",
+    "responsable": "Felipe Augusto Bermúdez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-071",
+    "nombre": "Activación de seguro de desempleo",
+    "categoria": "Seguro de Desempleo",
+    "responsable": "Felipe Augusto Bermúdez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-072",
+    "nombre": "Rechazo de reclamación de desempleo",
+    "categoria": "Seguro de Desempleo",
+    "responsable": "Felipe Augusto Bermúdez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-073",
+    "nombre": "Reclamación por daño en hogar",
+    "categoria": "Seguro de Hogar",
+    "responsable": "Mónica Alejandra Vega",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-074",
+    "nombre": "Cobro de prima de hogar no autorizado",
+    "categoria": "Seguro de Hogar",
+    "responsable": "Felipe Augusto Bermúdez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-075",
+    "nombre": "Cobro de seguro deudor incorrecto",
+    "categoria": "Seguro Deudor",
+    "responsable": "Felipe Augusto Bermúdez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-076",
+    "nombre": "Cancelación de seguro deudor",
+    "categoria": "Seguro Deudor",
+    "responsable": "Felipe Augusto Bermúdez",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-077",
+    "nombre": "Inconformidad con rendimientos del fondo",
+    "categoria": "Fondo de Inversión",
+    "responsable": "Germán Augusto Salazar",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-078",
+    "nombre": "Solicitud de retiro del fondo",
+    "categoria": "Fondo de Inversión",
+    "responsable": "Camilo Ernesto Herrera",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-079",
+    "nombre": "Error en valoración del portafolio",
+    "categoria": "Portafolio Personal",
+    "responsable": "Germán Augusto Salazar",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-080",
+    "nombre": "Solicitud de asesoría de inversión",
+    "categoria": "Portafolio Personal",
+    "responsable": "Camilo Ernesto Herrera",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-081",
+    "nombre": "Reporte negativo incorrecto en DataCrédito",
+    "categoria": "Reporte en DataCrédito",
+    "responsable": "Claudia Esperanza Niño",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-082",
+    "nombre": "Solicitud de eliminación de reporte",
+    "categoria": "Reporte en DataCrédito",
+    "responsable": "Claudia Esperanza Niño",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-083",
+    "nombre": "Demora en actualización de reporte",
+    "categoria": "Reporte en DataCrédito",
+    "responsable": "Claudia Esperanza Niño",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-084",
+    "nombre": "Inconformidad con tiempo de corrección",
+    "categoria": "Reporte en DataCrédito",
+    "responsable": "Claudia Esperanza Niño",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-085",
+    "nombre": "Reporte negativo incorrecto en TransUnion",
+    "categoria": "Reporte en TransUnion",
+    "responsable": "Claudia Esperanza Niño",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-086",
+    "nombre": "Solicitud de corrección en TransUnion",
+    "categoria": "Reporte en TransUnion",
+    "responsable": "Claudia Esperanza Niño",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-087",
+    "nombre": "Solicitud de historia crediticia",
+    "categoria": "Consulta de Historia Crediticia",
+    "responsable": "Claudia Esperanza Niño",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-088",
+    "nombre": "Inconformidad con historia crediticia",
+    "categoria": "Consulta de Historia Crediticia",
+    "responsable": "Natalia Johanna Pardo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-089",
+    "nombre": "Inscripción a taller financiero",
+    "categoria": "Talleres Financieros",
+    "responsable": "Ximena Patricia Lozano",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-090",
+    "nombre": "Solicitud de material educativo",
+    "categoria": "Talleres Financieros",
+    "responsable": "Ximena Patricia Lozano",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-091",
+    "nombre": "Inscripción a programa de ahorro",
+    "categoria": "Programa de Ahorro",
+    "responsable": "Ximena Patricia Lozano",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-092",
+    "nombre": "Demora en proceso de vinculación",
+    "categoria": "Vinculación de Asociado",
+    "responsable": "Patricia Inés Agudelo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-093",
+    "nombre": "Documentación rechazada en vinculación",
+    "categoria": "Vinculación de Asociado",
+    "responsable": "Patricia Inés Agudelo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-094",
+    "nombre": "Actualización de correo electrónico",
+    "categoria": "Actualización de Datos",
+    "responsable": "Patricia Inés Agudelo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-095",
+    "nombre": "Actualización de dirección y teléfono",
+    "categoria": "Actualización de Datos",
+    "responsable": "Patricia Inés Agudelo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-096",
+    "nombre": "Cambio de datos bancarios",
+    "categoria": "Actualización de Datos",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-097",
+    "nombre": "Actualización de número de celular",
+    "categoria": "Actualización de Datos",
+    "responsable": "Patricia Inés Agudelo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-098",
+    "nombre": "Solicitud de retiro voluntario",
+    "categoria": "Retiro Voluntario",
+    "responsable": "Oswaldo Enrique Pineda",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-099",
+    "nombre": "Demora en devolución de aportes",
+    "categoria": "Retiro Voluntario",
+    "responsable": "Mauricio León Salcedo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-100",
+    "nombre": "Cobro de mora incorrecto",
+    "categoria": "Gestión de Mora",
+    "responsable": "Esperanza del Carmen Ruiz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-101",
+    "nombre": "Inconformidad con gestión de cobranza",
+    "categoria": "Gestión de Mora",
+    "responsable": "Esperanza del Carmen Ruiz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-102",
+    "nombre": "Llamadas de cobranza inapropiadas",
+    "categoria": "Gestión de Mora",
+    "responsable": "Esperanza del Carmen Ruiz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-103",
+    "nombre": "Solicitud de paz y salvo de mora",
+    "categoria": "Gestión de Mora",
+    "responsable": "Esperanza del Carmen Ruiz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-104",
+    "nombre": "Solicitud de acuerdo de pago",
+    "categoria": "Acuerdo de Pago",
+    "responsable": "Esperanza del Carmen Ruiz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-105",
+    "nombre": "Incumplimiento de acuerdo por la cooperativa",
+    "categoria": "Acuerdo de Pago",
+    "responsable": "Esperanza del Carmen Ruiz",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-106",
+    "nombre": "Solicitud de reestructuración de crédito",
+    "categoria": "Reestructuración de Crédito",
+    "responsable": "Adriana Milena Cortés",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-107",
+    "nombre": "Demora en proceso de reestructuración",
+    "categoria": "Reestructuración de Crédito",
+    "responsable": "Adriana Milena Cortés",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-108",
+    "nombre": "Certificado de intereses pagados",
+    "categoria": "Certificado Tributario",
+    "responsable": "Beatriz Elena Cardona",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-109",
+    "nombre": "Certificado de retención en la fuente",
+    "categoria": "Certificado Tributario",
+    "responsable": "Beatriz Elena Cardona",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-110",
+    "nombre": "Certificado de GMF (4x1000)",
+    "categoria": "Certificado Tributario",
+    "responsable": "Beatriz Elena Cardona",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-111",
+    "nombre": "Extracto de cuenta de ahorro",
+    "categoria": "Extracto de Cuenta",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-112",
+    "nombre": "Extracto de crédito",
+    "categoria": "Extracto de Cuenta",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-113",
+    "nombre": "Extracto de CDT",
+    "categoria": "Extracto de Cuenta",
+    "responsable": "Marcela Suárez Peña",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-114",
+    "nombre": "Paz y salvo de crédito de consumo",
+    "categoria": "Paz y Salvo",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-115",
+    "nombre": "Paz y salvo de crédito de vivienda",
+    "categoria": "Paz y Salvo",
+    "responsable": "Nohora Cecilia Bernal",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-116",
+    "nombre": "Paz y salvo general de obligaciones",
+    "categoria": "Paz y Salvo",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-117",
+    "nombre": "Constancia de vinculación activa",
+    "categoria": "Constancia de Asociado",
+    "responsable": "Patricia Inés Agudelo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-118",
+    "nombre": "Constancia de antigüedad como asociado",
+    "categoria": "Constancia de Asociado",
+    "responsable": "Patricia Inés Agudelo",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-119",
+    "nombre": "Certificado de ingresos y retenciones",
+    "categoria": "Certificado de Ingresos",
+    "responsable": "Beatriz Elena Cardona",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-120",
+    "nombre": "Certificado de aportes sociales",
+    "categoria": "Certificado de Ingresos",
+    "responsable": "Beatriz Elena Cardona",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-121",
+    "nombre": "Solicitud de ampliación de plazo",
+    "categoria": "Refinanciación de Crédito",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-122",
+    "nombre": "Solicitud de período de gracia",
+    "categoria": "Refinanciación de Crédito",
+    "responsable": "Carlos Andrés Moreno",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-123",
+    "nombre": "Inconformidad con condiciones de refinanciación",
+    "categoria": "Refinanciación de Crédito",
+    "responsable": "Diana Carolina Ríos",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-124",
+    "nombre": "Inconformidad con cuota calculada",
+    "categoria": "Crédito de Consumo",
+    "responsable": "Diana Carolina Ríos",
+    "notificados": "—",
+    "estado": "activo"
+  },
+  {
+    "id": "sub-adm-125",
+    "nombre": "Oficina cerrada en horario de atención",
+    "categoria": "Atención Presencial",
+    "responsable": "Hernando José Pedraza",
+    "notificados": "—",
+    "estado": "activo"
+  }
+]

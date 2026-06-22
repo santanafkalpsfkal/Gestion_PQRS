@@ -1,0 +1,577 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crear caso por operador - Gestión PQRS SCKsystems">
+  <title>Crear caso por operador | Gestión PQRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/components.css" rel="stylesheet">
+  <link href="../assets/css/pages.css" rel="stylesheet">
+  <link href="../assets/css/responsive.css" rel="stylesheet">
+</head>
+<body class="page-app page-create-case-operator">
+
+  <div class="app-layout">
+    <div id="sidebar-container"></div>
+
+    <main class="app-main" role="main">
+      <div id="navbar-container"></div>
+
+      <div class="app-content">
+
+        <header class="operator-page-header">
+          <h1 class="operator-page-title">Crear caso por operador</h1>
+          <p class="operator-page-subtitle">Registro interno de FPQRS con validación de asociado</p>
+        </header>
+
+        <nav class="operator-stepper" aria-label="Progreso de creación de caso" id="operator-stepper">
+          <ol class="operator-stepper__list d-flex justify-content-between align-items-start list-unstyled mb-0">
+            <li class="operator-step is-active" data-step="1">
+              <div class="operator-step__inner">
+                <span class="operator-step__circle" data-icon-default="bi-search" aria-hidden="true">
+                  <i class="bi bi-search"></i>
+                </span>
+                <span class="operator-step__label">Buscar asociado</span>
+              </div>
+            </li>
+            <li class="operator-step" data-step="2">
+              <div class="operator-step__inner">
+                <span class="operator-step__circle" data-icon-default="bi-person-check" aria-hidden="true">
+                  <i class="bi bi-person-check"></i>
+                </span>
+                <span class="operator-step__label">Seleccionar asociado</span>
+              </div>
+            </li>
+            <li class="operator-step" data-step="3">
+              <div class="operator-step__inner">
+                <span class="operator-step__circle" data-icon-default="bi-file-earmark-plus" aria-hidden="true">
+                  <i class="bi bi-file-earmark-plus"></i>
+                </span>
+                <span class="operator-step__label">Registrar caso</span>
+              </div>
+            </li>
+            <li class="operator-step" data-step="4">
+              <div class="operator-step__inner">
+                <span class="operator-step__circle" data-icon-default="bi-check-circle" aria-hidden="true">
+                  <i class="bi bi-check-circle"></i>
+                </span>
+                <span class="operator-step__label">Confirmación</span>
+              </div>
+            </li>
+          </ol>
+        </nav>
+
+        <div class="operator-step-panels">
+
+          <!-- Paso 1: Buscar asociado -->
+          <section
+            class="operator-step-panel is-visible"
+            id="step-panel-1"
+            data-step-panel="1"
+            aria-labelledby="search-card-title"
+          >
+            <article class="card operator-search-card shadow-sm rounded-3 border-0">
+              <div class="card-body operator-search-card__body">
+                <header class="operator-search-header d-flex align-items-start gap-3">
+                  <div
+                    class="operator-search-header__icon rounded-circle bg-primary bg-opacity-10 d-flex align-items-center justify-content-center flex-shrink-0"
+                    aria-hidden="true"
+                  >
+                    <i class="bi bi-search text-primary"></i>
+                  </div>
+                  <div class="operator-search-header__text">
+                    <h2 class="h5 fw-bold mb-1" id="search-card-title">Validar asociado</h2>
+                    <p class="text-muted mb-0 operator-search-header__subtitle">
+                      Ingrese el número de identificación y/o correo electrónico para buscar al asociado en el sistema.
+                    </p>
+                  </div>
+                </header>
+
+                <form id="form-validate-associate" class="operator-search-form" novalidate>
+                  <fieldset class="operator-search-fieldset border-0 p-0 m-0">
+                    <legend class="visually-hidden">Datos de búsqueda del asociado</legend>
+
+                    <div class="row g-4">
+                      <div class="col-12 col-md-6">
+                        <label for="associate-id" class="form-label operator-search-label">
+                          Número de identificación
+                        </label>
+                        <div class="input-group operator-search-input-group">
+                          <span class="input-group-text" aria-hidden="true">
+                            <i class="bi bi-person-vcard"></i>
+                          </span>
+                          <input
+                            type="text"
+                            class="form-control operator-search-input"
+                            id="associate-id"
+                            name="associateId"
+                            placeholder="Ej: 1082456789"
+                            autocomplete="off"
+                            inputmode="numeric"
+                            aria-describedby="associate-id-error"
+                          >
+                        </div>
+                        <div class="invalid-feedback" id="associate-id-error"></div>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <label for="associate-email" class="form-label operator-search-label">
+                          Correo electrónico
+                        </label>
+                        <div class="input-group operator-search-input-group">
+                          <span class="input-group-text" aria-hidden="true">
+                            <i class="bi bi-envelope"></i>
+                          </span>
+                          <input
+                            type="email"
+                            class="form-control operator-search-input"
+                            id="associate-email"
+                            name="associateEmail"
+                            placeholder="Ej: nombre@correo.com"
+                            autocomplete="email"
+                            aria-describedby="associate-email-error"
+                          >
+                        </div>
+                        <div class="invalid-feedback" id="associate-email-error"></div>
+                      </div>
+                    </div>
+
+                    <div class="operator-search-actions mt-4">
+                      <button type="submit" class="btn btn-primary operator-search-submit" id="btn-validate-associate">
+                        <span class="btn-validate-icon" aria-hidden="true">
+                          <i class="bi bi-search"></i>
+                        </span>
+                        <span
+                          class="btn-validate-spinner spinner-border spinner-border-sm d-none"
+                          role="status"
+                          aria-hidden="true"
+                        ></span>
+                        <span class="btn-operator-validate__text">Validar asociado</span>
+                      </button>
+                    </div>
+                  </fieldset>
+                </form>
+              </div>
+            </article>
+          </section>
+
+          <!-- Paso 2: Resultados y selección de asociado -->
+          <section
+            class="operator-step-panel"
+            id="step-panel-2"
+            data-step-panel="2"
+            aria-labelledby="select-associate-title"
+            hidden
+          >
+            <article class="card operator-flow-card">
+              <div class="card-body">
+
+                <!-- Vista tabla de resultados -->
+                <div id="associate-table-view">
+                  <header class="operator-flow-card__header">
+                    <h2 class="operator-flow-card__title" id="select-associate-title">
+                      <i class="bi bi-people" aria-hidden="true"></i>
+                      Resultados de búsqueda
+                    </h2>
+                    <p class="operator-flow-card__desc" id="results-summary">
+                      Seleccione el asociado correcto de la lista para continuar con el registro del caso.
+                    </p>
+                  </header>
+
+                  <div class="operator-results-meta" id="results-count" role="status"></div>
+
+                  <div class="table-responsive operator-results-table-wrap">
+                    <table class="table table-hover operator-associates-table mb-0" id="associates-results-table">
+                      <thead>
+                        <tr>
+                          <th scope="col">Nombre</th>
+                          <th scope="col">Tipo ID</th>
+                          <th scope="col">Número</th>
+                          <th scope="col">Correo</th>
+                          <th scope="col">Teléfono</th>
+                          <th scope="col">Estado</th>
+                          <th scope="col" class="text-end">Acción</th>
+                        </tr>
+                      </thead>
+                      <tbody id="associates-results-body"></tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <!-- Vista asociado encontrado -->
+                <div id="associate-detail-view" class="d-none">
+                  <header class="operator-flow-card__header">
+                    <h2 class="operator-flow-card__title" id="found-associate-title">
+                      <i class="bi bi-person-check" aria-hidden="true"></i>
+                      Asociado encontrado
+                    </h2>
+                    <p class="operator-flow-card__desc">
+                      Verifique la información del asociado antes de continuar con el registro del caso FPQRS.
+                    </p>
+                  </header>
+
+                  <div class="operator-found-card" id="associate-found-card">
+                    <div class="operator-found-card__avatar" id="found-avatar" aria-hidden="true">—</div>
+                    <div class="operator-found-card__grid">
+                      <div class="operator-found-field">
+                        <span class="operator-found-field__label">Nombre</span>
+                        <span class="operator-found-field__value" id="found-nombre">—</span>
+                      </div>
+                      <div class="operator-found-field">
+                        <span class="operator-found-field__label">NIT / Identificación</span>
+                        <span class="operator-found-field__value" id="found-identificacion">—</span>
+                      </div>
+                      <div class="operator-found-field">
+                        <span class="operator-found-field__label">Correo electrónico</span>
+                        <span class="operator-found-field__value" id="found-email">—</span>
+                      </div>
+                      <div class="operator-found-field">
+                        <span class="operator-found-field__label">Teléfono</span>
+                        <span class="operator-found-field__value" id="found-telefono">—</span>
+                      </div>
+                      <div class="operator-found-field operator-found-field--full">
+                        <span class="operator-found-field__label">Dirección</span>
+                        <span class="operator-found-field__value" id="found-direccion">—</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <footer
+                  class="action-footer action-footer--split d-flex justify-content-start align-items-center mt-4 pt-3 border-top gap-3"
+                  id="step2-action-footer"
+                >
+                  <button type="button" class="btn btn-outline-secondary" id="btn-change-associate-step2">
+                    <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                    Cambiar asociado
+                  </button>
+                  <button type="button" class="btn btn-primary d-none" id="btn-select-continue">
+                    Seleccionar y continuar
+                    <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                  </button>
+                </footer>
+
+              </div>
+            </article>
+          </section>
+
+          <!-- Paso 3: Registrar caso -->
+          <section
+            class="operator-step-panel"
+            id="step-panel-3"
+            data-step-panel="3"
+            aria-labelledby="register-case-title"
+            hidden
+          >
+            <!-- Banner asociado seleccionado -->
+            <article class="card operator-selected-banner shadow-sm rounded-3">
+              <div class="card-body">
+                <div class="operator-selected-banner__inner d-flex justify-content-between align-items-center gap-3">
+                  <div class="operator-selected-banner__main">
+                    <div class="operator-selected-banner__avatar" id="register-banner-avatar" aria-hidden="true">—</div>
+                    <div class="operator-selected-banner__info">
+                      <span class="operator-selected-banner__label">Asociado seleccionado</span>
+                      <h3 class="operator-selected-banner__name" id="register-banner-name">—</h3>
+                      <p class="operator-selected-banner__meta" id="register-banner-meta">—</p>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-outline-secondary" id="btn-change-associate">
+                    Cambiar
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card operator-flow-card shadow-sm rounded-3 operator-register-card">
+              <div class="card-body">
+                <header class="operator-flow-card__header">
+                  <h2 class="operator-flow-card__title" id="register-case-title">
+                    <i class="bi bi-file-earmark-plus" aria-hidden="true"></i>
+                    Registrar caso
+                  </h2>
+                  <p class="operator-flow-card__desc">
+                    Complete la información del caso FPQRS para el asociado seleccionado.
+                  </p>
+                </header>
+
+                <form id="form-register-case" novalidate>
+                  <div class="row g-3">
+                    <div class="col-12 col-md-6">
+                      <label for="op-case-tipo" class="operator-field-label">
+                        Tipo de caso <span class="operator-required" aria-hidden="true">*</span>
+                      </label>
+                      <select class="form-select operator-select" id="op-case-tipo" required aria-required="true">
+                        <option value="">Seleccione...</option>
+                        <option value="peticion">Petición</option>
+                        <option value="queja">Queja</option>
+                        <option value="reclamo">Reclamo</option>
+                        <option value="sugerencia">Sugerencia</option>
+                        <option value="felicitacion">Felicitación</option>
+                      </select>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <label for="op-case-servicio" class="operator-field-label">
+                        Servicio <span class="operator-required" aria-hidden="true">*</span>
+                      </label>
+                      <select class="form-select operator-select operator-cascade-select" id="op-case-servicio" required aria-required="true" disabled title="Seleccione primero el tipo de caso">
+                        <option value="">Seleccione un tipo de caso primero</option>
+                      </select>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <label for="op-case-categoria" class="operator-field-label">
+                        Categoría <span class="operator-required" aria-hidden="true">*</span>
+                      </label>
+                      <select class="form-select operator-select operator-cascade-select" id="op-case-categoria" required aria-required="true" disabled title="Seleccione primero un servicio">
+                        <option value="">Seleccione un servicio primero</option>
+                      </select>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <label for="op-case-subcategoria" class="operator-field-label">
+                        Subcategoría <span class="operator-required" aria-hidden="true">*</span>
+                      </label>
+                      <select class="form-select operator-select operator-cascade-select" id="op-case-subcategoria" required aria-required="true" disabled title="Seleccione primero una categoría">
+                        <option value="">Seleccione una categoría primero</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <label for="op-case-descripcion" class="operator-field-label">
+                        Descripción detallada <span class="operator-required" aria-hidden="true">*</span>
+                      </label>
+                      <div class="operator-textarea-wrap">
+                        <textarea
+                          class="form-control operator-textarea"
+                          id="op-case-descripcion"
+                          rows="5"
+                          required
+                          aria-required="true"
+                          placeholder="Describa el caso con el mayor detalle posible: fechas, montos, referencias de pago u otros datos relevantes."
+                        ></textarea>
+                        <span class="operator-char-counter" id="op-char-counter" aria-live="polite">0 caracteres</span>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <label for="op-case-canal" class="operator-field-label">
+                        Canal de registro <span class="operator-required" aria-hidden="true">*</span>
+                      </label>
+                      <select class="form-select operator-select" id="op-case-canal" required aria-required="true">
+                        <option value="">Seleccione...</option>
+                        <option value="presencial">Atención presencial</option>
+                        <option value="telefono">Línea telefónica</option>
+                        <option value="app-movil">App Móvil</option>
+                        <option value="portal-web">Portal Web</option>
+                        <option value="correo">Correo electrónico</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="operator-register-section">
+                    <h3 class="operator-register-section__title">Documentos de soporte</h3>
+                    <p class="operator-register-section__hint">Adjunte archivos de soporte si aplica (opcional).</p>
+
+                    <div
+                      class="operator-dropzone"
+                      id="op-dropzone"
+                      role="button"
+                      tabindex="0"
+                      aria-label="Seleccionar o arrastrar documentos de soporte"
+                    >
+                      <i class="bi bi-cloud-arrow-up operator-dropzone__icon" aria-hidden="true"></i>
+                      <p class="operator-dropzone__title">Haga clic para adjuntar archivos o arrástrelos aquí</p>
+                      <p class="operator-dropzone__detail">PDF, imágenes o documentos — Máx. 20 MB por archivo</p>
+                      <input
+                        type="file"
+                        class="operator-dropzone__input"
+                        id="op-file-input"
+                        multiple
+                        accept=".pdf,.png,.jpg,.jpeg,.webp,.doc,.docx"
+                        aria-hidden="true"
+                      >
+                    </div>
+
+                    <ul class="operator-file-list d-none" id="op-file-list" aria-live="polite"></ul>
+                  </div>
+
+                  <div class="operator-auto-assign-banner rounded-3" role="note">
+                    <div class="operator-auto-assign-banner__icon" aria-hidden="true">
+                      <i class="bi bi-stars"></i>
+                    </div>
+                    <div class="operator-auto-assign-banner__content">
+                      <p class="operator-auto-assign-banner__title">Asignación automática</p>
+                      <p class="operator-auto-assign-banner__text">
+                        El sistema asignará automáticamente el número de radicado, la prioridad, el responsable,
+                        la fecha y la hora de registro según los parámetros configurados.
+                      </p>
+                    </div>
+                  </div>
+
+                  <footer class="action-footer action-footer--split d-flex justify-content-between align-items-center mt-4 pt-3 border-top gap-3">
+                    <button type="button" class="btn btn-outline-secondary" id="btn-register-back">
+                      <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                      Atrás
+                    </button>
+                    <button type="submit" class="btn btn-primary" id="btn-create-case" disabled>
+                      <i class="bi bi-check-lg" aria-hidden="true"></i>
+                      Crear caso
+                    </button>
+                  </footer>
+                </form>
+              </div>
+            </article>
+          </section>
+
+          <!-- Paso 4: Confirmación -->
+          <section
+            class="operator-step-panel"
+            id="step-panel-4"
+            data-step-panel="4"
+            aria-labelledby="confirmation-success-title"
+            hidden
+          >
+            <article class="operator-success-banner rounded-3 shadow-sm" role="status" aria-live="polite">
+              <div class="operator-success-banner__icon" aria-hidden="true">
+                <i class="bi bi-check-circle-fill"></i>
+              </div>
+              <h2 class="operator-success-banner__title" id="confirmation-success-title">
+                ¡Caso creado exitosamente!
+              </h2>
+              <p class="operator-success-banner__subtitle">
+                El caso ha sido radicado y asignado al responsable correspondiente
+              </p>
+              <div class="operator-radicado-box">
+                <span class="operator-radicado-box__hash" aria-hidden="true">#</span>
+                <span class="operator-radicado-box__number" id="confirm-radicado">FPQRS-2026-0000</span>
+              </div>
+            </article>
+
+            <article class="card operator-confirm-summary shadow-sm rounded-3">
+              <div class="card-body">
+                <header class="operator-confirm-summary__header">
+                  <h2 class="operator-confirm-summary__title">
+                    <i class="bi bi-file-earmark-text" aria-hidden="true"></i>
+                    Resumen del caso
+                  </h2>
+                </header>
+
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Radicado</span>
+                      <span class="operator-summary-field__value" id="summary-radicado">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Fecha de creación</span>
+                      <span class="operator-summary-field__value" id="summary-fecha">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Asociado</span>
+                      <span class="operator-summary-field__value" id="summary-asociado">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Identificación</span>
+                      <span class="operator-summary-field__value" id="summary-identificacion">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Tipo de caso</span>
+                      <span class="operator-summary-field__value" id="summary-tipo">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Servicio</span>
+                      <span class="operator-summary-field__value" id="summary-servicio">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Categoría</span>
+                      <span class="operator-summary-field__value" id="summary-categoria">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Subcategoría</span>
+                      <span class="operator-summary-field__value" id="summary-subcategoria">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Prioridad</span>
+                      <span class="operator-summary-field__value" id="summary-prioridad">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Responsable</span>
+                      <span class="operator-summary-field__value" id="summary-responsable">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">SLA</span>
+                      <span class="operator-summary-field__value" id="summary-sla">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Canal de registro</span>
+                      <span class="operator-summary-field__value" id="summary-canal">—</span>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="operator-summary-field">
+                      <span class="operator-summary-field__label">Descripción</span>
+                      <div class="operator-summary-description" id="summary-descripcion">—</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="operator-audit-banner rounded-3" role="note">
+              <i class="bi bi-shield-check operator-audit-banner__icon" aria-hidden="true"></i>
+              <p class="operator-audit-banner__text" id="confirm-audit-text">—</p>
+            </article>
+
+            <footer class="action-footer action-footer--split d-flex justify-content-between align-items-center mt-4 pt-3 border-top gap-3">
+              <a href="inbox.html" class="btn btn-outline-secondary" id="btn-go-inbox">
+                <i class="bi bi-inbox" aria-hidden="true"></i>
+                Ir a bandeja de casos
+              </a>
+              <button type="button" class="btn btn-primary" id="btn-create-another">
+                <i class="bi bi-plus-circle" aria-hidden="true"></i>
+                Crear otro caso
+              </button>
+            </footer>
+          </section>
+
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/data/fpqrs-form-catalogs.seed.js"></script>
+  <script src="../assets/js/services/storage.service.js"></script>
+  <script src="../assets/js/services/auth.service.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/modules/create-case-operator.js"></script>
+</body>
+</html>

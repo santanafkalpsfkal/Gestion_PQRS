@@ -1,0 +1,362 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Registrar caso FPQRS - SCKsystems Portal de Atención al Asociado">
+  <title>Registrar caso FPQRS | SCKsystems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/components.css" rel="stylesheet">
+  <link href="../assets/css/pages.css" rel="stylesheet">
+  <link href="../assets/css/responsive.css" rel="stylesheet">
+</head>
+<body class="page-fpqrs">
+
+  <!-- Layout administrativo (modo admin) -->
+  <div id="admin-layout" class="d-none">
+    <div class="app-layout">
+      <div id="sidebar-container"></div>
+      <main class="app-main" role="main">
+        <div id="navbar-container"></div>
+        <div class="app-content fpqrs-admin-content">
+          <div id="form-content-admin"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Layout público -->
+  <div id="public-layout">
+    <header class="fpqrs-portal-header" role="banner">
+      <div class="container fpqrs-portal-header__container">
+        <div class="fpqrs-portal-header__inner">
+          <div class="fpqrs-portal-header__brand">
+            <div class="fpqrs-portal-brand-main">
+              <div class="fpqrs-portal-logo-row">
+                <img
+                  src="../assets/img/Logo_SCKora_Red_Socia.png"
+                  alt="SCKsystems"
+                  class="fpqrs-portal-logo"
+                  width="44"
+                  height="44"
+                >
+                <span class="fpqrs-portal-logo-text">Gestión PQRS</span>
+              </div>
+              <p class="fpqrs-portal-subtitle">SCKsystems — Portal de Atención al Cliente</p>
+            </div>
+          </div>
+          <div class="fpqrs-service-status" role="status" aria-live="polite">
+            <span class="fpqrs-service-status__dot" aria-hidden="true"></span>
+            <span class="fpqrs-service-status__text">Servicio disponible</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="fpqrs-public-main" role="main">
+      <div class="container fpqrs-public-container">
+        <div id="form-content-public"></div>
+      </div>
+    </main>
+
+    <footer class="fpqrs-public-footer">
+      <div class="container">
+        <p>&copy; 2026 SCKsystems. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </div>
+
+  <template id="form-template">
+    <div class="fpqrs-form-page">
+      <header class="fpqrs-form-page-header">
+        <h1 class="fpqrs-form-page-title" id="form-page-title">Registrar caso FPQRS</h1>
+        <p class="fpqrs-form-page-subtitle">
+          Complete el formulario para radicar su Petición, Queja, Reclamo o Sugerencia.
+          Los campos marcados con <span class="fpqrs-required-mark" aria-hidden="true">*</span> son obligatorios.
+        </p>
+      </header>
+
+      <div class="fpqrs-info-banner" role="note">
+        <i class="bi bi-info-circle-fill fpqrs-info-banner__icon" aria-hidden="true"></i>
+        <div class="fpqrs-info-banner__content">
+          <p class="fpqrs-info-banner__title mb-0">Información importante</p>
+          <p class="fpqrs-info-banner__text mb-0">
+            Al enviar este formulario, su caso será radicado y recibirá un número de seguimiento.
+            Nuestro equipo le contactará según los tiempos de respuesta establecidos por la
+            Superintendencia Financiera de Colombia.
+          </p>
+        </div>
+      </div>
+
+      <div id="form-alert-container" role="alert" aria-live="polite"></div>
+
+      <form id="form-fpqrs" class="fpqrs-form" novalidate>
+
+        <section class="card shadow-sm fpqrs-section-card" aria-labelledby="section-datos-personales">
+          <div class="card-body p-4">
+            <div class="fpqrs-section-card__head">
+              <div class="fpqrs-section-card__icon fpqrs-section-card__icon--person" aria-hidden="true">
+                <i class="bi bi-person"></i>
+              </div>
+              <div>
+                <h2 class="fpqrs-section-card__title" id="section-datos-personales">Datos personales</h2>
+                <p class="fpqrs-section-card__subtitle">Información del asociado que registra el caso</p>
+              </div>
+            </div>
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label for="tipo-identificacion" class="form-label fpqrs-form-label">
+                  Tipo de identificación <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <select class="form-select fpqrs-form-control" id="tipo-identificacion" required aria-required="true">
+                  <option value="">Seleccionar...</option>
+                  <option value="CC">Cédula de ciudadanía</option>
+                  <option value="CE">Cédula de extranjería</option>
+                  <option value="TI">Tarjeta de identidad</option>
+                  <option value="NIT">NIT</option>
+                  <option value="PAS">Pasaporte</option>
+                </select>
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="numero-identificacion" class="form-label fpqrs-form-label">
+                  Número de identificación <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  class="form-control fpqrs-form-control"
+                  id="numero-identificacion"
+                  required
+                  aria-required="true"
+                  autocomplete="off"
+                  placeholder="Ej: 1082456789"
+                >
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="nombre-completo" class="form-label fpqrs-form-label">
+                  Nombre completo <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  class="form-control fpqrs-form-control"
+                  id="nombre-completo"
+                  required
+                  aria-required="true"
+                  autocomplete="name"
+                  placeholder="Nombres y apellidos completos"
+                >
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="correo" class="form-label fpqrs-form-label">
+                  Correo electrónico <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <p class="fpqrs-field-hint">Le enviaremos confirmación y actualizaciones a este correo</p>
+                <input
+                  type="email"
+                  class="form-control fpqrs-form-control"
+                  id="correo"
+                  required
+                  aria-required="true"
+                  autocomplete="email"
+                  placeholder="correo@ejemplo.com"
+                >
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="celular" class="form-label fpqrs-form-label">
+                  Número de celular <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="tel"
+                  class="form-control fpqrs-form-control"
+                  id="celular"
+                  required
+                  aria-required="true"
+                  autocomplete="tel"
+                  placeholder="3XXXXXXXXX"
+                >
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="direccion" class="form-label fpqrs-form-label">Dirección de residencia</label>
+                <input
+                  type="text"
+                  class="form-control fpqrs-form-control"
+                  id="direccion"
+                  autocomplete="street-address"
+                  placeholder="Calle, carrera, número, ciudad"
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card shadow-sm fpqrs-section-card" aria-labelledby="section-datos-caso">
+          <div class="card-body p-4">
+            <div class="fpqrs-section-card__head">
+              <div class="fpqrs-section-card__icon fpqrs-section-card__icon--case" aria-hidden="true">
+                <i class="bi bi-briefcase"></i>
+              </div>
+              <div>
+                <h2 class="fpqrs-section-card__title" id="section-datos-caso">Datos del caso</h2>
+                <p class="fpqrs-section-card__subtitle">Describa detalladamente su solicitud para una atención más ágil</p>
+              </div>
+            </div>
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label for="case-tipo" class="form-label fpqrs-form-label">
+                  Tipo de caso <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <p class="fpqrs-field-hint">¿Qué tipo de comunicación desea radicar?</p>
+                <select class="form-select fpqrs-form-control" id="case-tipo" required aria-required="true">
+                  <option value="">Seleccionar tipo de caso...</option>
+                  <option value="peticion">Petición</option>
+                  <option value="queja">Queja</option>
+                  <option value="reclamo">Reclamo</option>
+                  <option value="sugerencia">Sugerencia</option>
+                </select>
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="case-servicio" class="form-label fpqrs-form-label">
+                  Servicio <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <p class="fpqrs-field-hint">¿Sobre qué servicio de la cooperativa es su caso?</p>
+                <select class="form-select fpqrs-form-control fpqrs-cascade-select" id="case-servicio" required aria-required="true" disabled title="Seleccione primero el tipo de caso">
+                  <option value="">Seleccionar servicio...</option>
+                </select>
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="case-categoria" class="form-label fpqrs-form-label">
+                  Categoría <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <p class="fpqrs-field-hint">Seleccione primero el servicio para ver las categorías disponibles</p>
+                <select class="form-select fpqrs-form-control fpqrs-cascade-select" id="case-categoria" required aria-required="true" disabled title="Seleccione primero un servicio">
+                  <option value="">Seleccionar categoría...</option>
+                </select>
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="case-subcategoria" class="form-label fpqrs-form-label">
+                  Subcategoría <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <p class="fpqrs-field-hint">Seleccione la subcategoría que mejor describe su caso</p>
+                <select class="form-select fpqrs-form-control fpqrs-cascade-select" id="case-subcategoria" required aria-required="true" disabled title="Seleccione primero una categoría">
+                  <option value="">Seleccionar subcategoría...</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="case-descripcion" class="form-label fpqrs-form-label">
+                  Descripción detallada del caso <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+                </label>
+                <p class="fpqrs-field-hint">
+                  Incluya fechas, montos, números de transacción y cualquier detalle relevante que facilite la gestión de su caso
+                </p>
+                <textarea
+                  class="form-control fpqrs-form-control fpqrs-form-textarea"
+                  id="case-descripcion"
+                  rows="6"
+                  required
+                  aria-required="true"
+                  minlength="20"
+                  placeholder="Describa su caso con el mayor detalle posible. Ej: El día 3 de mayo realicé un pago PSE por valor de $2.350.000 con código de transacción PSE-20260503-8847. El dinero fue debitado de mi cuenta pero no fue acreditado en el banco destino..."
+                ></textarea>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card shadow-sm fpqrs-section-card" aria-labelledby="section-documentos">
+          <div class="card-body p-4">
+            <h2 class="fpqrs-section-card__title fpqrs-section-card__title--plain" id="section-documentos">Documentos de soporte</h2>
+            <p class="fpqrs-section-card__hint">
+              Adjunte capturas de pantalla, comprobantes u otros documentos que respalden su caso (máx. 5 archivos, 5 MB c/u)
+            </p>
+
+            <div
+              class="fpqrs-dropzone"
+              id="fpqrs-dropzone"
+              role="button"
+              tabindex="0"
+              aria-label="Seleccionar o arrastrar documentos de soporte"
+            >
+              <i class="bi bi-cloud-arrow-up fpqrs-dropzone__icon" aria-hidden="true"></i>
+              <p class="fpqrs-dropzone__title">Arrastre archivos aquí o haga clic para seleccionar</p>
+              <p class="fpqrs-dropzone__detail">PDF, JPG, PNG, DOCX — máximo 5 MB por archivo</p>
+              <input
+                type="file"
+                class="fpqrs-dropzone__input"
+                id="fpqrs-file-input"
+                multiple
+                accept=".pdf,.png,.jpg,.jpeg,.webp,.doc,.docx"
+                aria-hidden="true"
+              >
+            </div>
+
+            <ul class="fpqrs-file-list hidden" id="fpqrs-file-list" aria-live="polite"></ul>
+          </div>
+        </section>
+
+        <div class="fpqrs-consent-block">
+          <label class="fpqrs-consent-label" for="consent-datos">
+            <input type="checkbox" class="form-check-input fpqrs-consent-checkbox" id="consent-datos" required aria-required="true">
+            <span class="fpqrs-consent-text">
+              Autorizo a SCKsystems para recolectar, almacenar, usar y tratar mis datos personales conforme a la
+              <a href="#" class="fpqrs-consent-link" id="consent-policy-link">Política de Tratamiento de Datos Personales</a>
+              y la Ley 1581 de 2012, con el fin de gestionar mi solicitud FPQRS y contactarme durante el proceso de atención.
+              <span class="fpqrs-required-mark" aria-hidden="true">*</span>
+            </span>
+          </label>
+        </div>
+
+        <section class="card shadow-sm fpqrs-submit-card" aria-labelledby="fpqrs-submit-card-title">
+          <div class="fpqrs-submit-card__inner">
+            <div class="fpqrs-submit-card__info">
+              <h2 class="fpqrs-submit-card__title" id="fpqrs-submit-card-title">¿Listo para radicar su caso?</h2>
+              <p class="fpqrs-submit-card__desc">
+                Recibirá un número de radicado y confirmación por correo electrónico
+              </p>
+            </div>
+            <button type="submit" class="btn fpqrs-submit-btn" id="btn-submit-form">
+              <span class="fpqrs-submit-btn__text">Radicar caso FPQRS</span>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </section>
+
+      </form>
+    </div>
+  </template>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="app-toast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header">
+        <i class="bi bi-check-circle-fill text-success me-2" id="toast-icon" aria-hidden="true"></i>
+        <strong class="me-auto">FPQRS</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+      <div class="toast-body" id="toast-message"></div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/data/admin-catalogs.seed.js"></script>
+  <script src="../assets/js/data/fpqrs-form-catalogs.seed.js"></script>
+  <script src="../assets/js/services/storage.service.js"></script>
+  <script src="../assets/js/services/auth.service.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script>
+    $(function () {
+      var template = document.getElementById('form-template');
+      var clone = template.content.cloneNode(true);
+      var isAdmin = new URLSearchParams(window.location.search).get('mode') === 'admin';
+      var target = isAdmin ? '#form-content-admin' : '#form-content-public';
+      $(target).append(clone);
+    });
+  </script>
+  <script src="../assets/js/modules/fpqrs-form.js"></script>
+</body>
+</html>

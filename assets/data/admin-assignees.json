@@ -1,0 +1,258 @@
+[
+  {
+    "id": "rsp-adm-001",
+    "nombre": "Valentina Ospina Ríos",
+    "cargo": "Coordinadora de Atención al Asociado",
+    "area": "Servicio al Asociado",
+    "correo": "v.ospina@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-002",
+    "nombre": "Carlos Andrés Moreno",
+    "cargo": "Analista de Crédito Senior",
+    "area": "Cartera y Crédito",
+    "correo": "c.moreno@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-003",
+    "nombre": "Luisa Fernanda Vargas",
+    "cargo": "Especialista Canales Digitales",
+    "area": "Tecnología e Innovación",
+    "correo": "l.vargas@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-004",
+    "nombre": "Jorge Iván Castillo",
+    "cargo": "Jefe de Operaciones Financieras",
+    "area": "Operaciones Financieras",
+    "correo": "j.castillo@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-005",
+    "nombre": "Marcela Suárez Peña",
+    "cargo": "Analista de Ahorro y Captación",
+    "area": "Captación y Ahorro",
+    "correo": "m.suarez@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-006",
+    "nombre": "Andrés Felipe Gómez",
+    "cargo": "Gestor de Reclamaciones",
+    "area": "Gestión de Reclamos",
+    "correo": "a.gomez@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-007",
+    "nombre": "Diana Carolina Ríos",
+    "cargo": "Analista de Cartera",
+    "area": "Cartera y Crédito",
+    "correo": "d.rios@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-008",
+    "nombre": "Felipe Augusto Bermúdez",
+    "cargo": "Especialista en Seguros",
+    "area": "Seguros y Protección",
+    "correo": "f.bermudez@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-009",
+    "nombre": "Natalia Johanna Pardo",
+    "cargo": "Analista de Cumplimiento",
+    "area": "Cumplimiento y Control",
+    "correo": "n.pardo@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-010",
+    "nombre": "Sebastián Arango Vélez",
+    "cargo": "Desarrollador de Aplicaciones",
+    "area": "Tecnología e Innovación",
+    "correo": "s.arango@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-011",
+    "nombre": "Paola Andrea Cifuentes",
+    "cargo": "Asesora Comercial Senior",
+    "area": "Comercial",
+    "correo": "p.cifuentes@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-012",
+    "nombre": "Mauricio León Salcedo",
+    "cargo": "Jefe de Tesorería",
+    "area": "Tesorería",
+    "correo": "m.leon@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-013",
+    "nombre": "Adriana Milena Cortés",
+    "cargo": "Analista de Riesgo Crediticio",
+    "area": "Riesgo",
+    "correo": "a.cortes@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-014",
+    "nombre": "Hernando José Pedraza",
+    "cargo": "Coordinador de Oficinas",
+    "area": "Red de Oficinas",
+    "correo": "h.pedraza@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-015",
+    "nombre": "Claudia Esperanza Niño",
+    "cargo": "Especialista en Centrales de Riesgo",
+    "area": "Riesgo",
+    "correo": "c.nino@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-016",
+    "nombre": "Rodrigo Esteban Muñoz",
+    "cargo": "Analista de Pagos Electrónicos",
+    "area": "Operaciones Financieras",
+    "correo": "r.munoz@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-017",
+    "nombre": "Ximena Patricia Lozano",
+    "cargo": "Gestora de Educación Financiera",
+    "area": "Educación Cooperativa",
+    "correo": "x.lozano@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-018",
+    "nombre": "Camilo Ernesto Herrera",
+    "cargo": "Analista de Inversiones",
+    "area": "Inversiones",
+    "correo": "c.herrera@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-019",
+    "nombre": "Yolanda Beatriz Soto",
+    "cargo": "Coordinadora de Cumplimiento",
+    "area": "Cumplimiento y Control",
+    "correo": "y.soto@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-020",
+    "nombre": "Gustavo Adolfo Ramírez",
+    "cargo": "Jefe de Sistemas",
+    "area": "Tecnología e Innovación",
+    "correo": "g.ramirez@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-021",
+    "nombre": "Liliana Marcela Torres",
+    "cargo": "Analista de Nómina",
+    "area": "Recursos Humanos",
+    "correo": "l.torres@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-022",
+    "nombre": "Oswaldo Enrique Pineda",
+    "cargo": "Asesor Jurídico",
+    "area": "Jurídica",
+    "correo": "o.pineda@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-023",
+    "nombre": "Beatriz Elena Cardona",
+    "cargo": "Analista de Contabilidad",
+    "area": "Contabilidad",
+    "correo": "b.cardona@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-024",
+    "nombre": "Jairo Alfonso Medina",
+    "cargo": "Coordinador de Seguridad Informática",
+    "area": "Seguridad Informática",
+    "correo": "j.medina@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-025",
+    "nombre": "Esperanza del Carmen Ruiz",
+    "cargo": "Analista de Cobranza",
+    "area": "Cartera y Crédito",
+    "correo": "e.ruiz@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-026",
+    "nombre": "Fabio Alejandro Quintero",
+    "cargo": "Especialista en Crédito Empresarial",
+    "area": "Cartera y Crédito",
+    "correo": "f.quintero@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-027",
+    "nombre": "Mónica Alejandra Vega",
+    "cargo": "Analista de Seguros de Vida",
+    "area": "Seguros y Protección",
+    "correo": "mo.vega@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-028",
+    "nombre": "Iván Darío Zapata",
+    "cargo": "Coordinador de Canales Alternos",
+    "area": "Tecnología e Innovación",
+    "correo": "i.zapata@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-029",
+    "nombre": "Patricia Inés Agudelo",
+    "cargo": "Analista de Servicio al Asociado",
+    "area": "Servicio al Asociado",
+    "correo": "p.agudelo@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-030",
+    "nombre": "Álvaro Hernán Castaño",
+    "cargo": "Jefe de Auditoría Interna",
+    "area": "Auditoría",
+    "correo": "a.castano@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-031",
+    "nombre": "Nohora Cecilia Bernal",
+    "cargo": "Analista de Crédito Vivienda",
+    "area": "Cartera y Crédito",
+    "correo": "n.bernal@cooperativa.com.co",
+    "estado": "activo"
+  },
+  {
+    "id": "rsp-adm-032",
+    "nombre": "Germán Augusto Salazar",
+    "cargo": "Especialista en Portafolio",
+    "area": "Inversiones",
+    "correo": "g.salazar@cooperativa.com.co",
+    "estado": "activo"
+  }
+]

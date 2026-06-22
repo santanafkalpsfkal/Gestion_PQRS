@@ -1,0 +1,884 @@
+[
+  {
+    "id": "cpc-001",
+    "categoria": "Crédito de Consumo",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 120,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-002",
+    "categoria": "Crédito de Consumo",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-003",
+    "categoria": "Crédito de Consumo",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-004",
+    "categoria": "Crédito de Consumo",
+    "prioridad": "Crítica",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "red",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-005",
+    "categoria": "Crédito de Vivienda",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 168,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-006",
+    "categoria": "Crédito de Vivienda",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 96,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-007",
+    "categoria": "Crédito de Vivienda",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 48,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-008",
+    "categoria": "Crédito Empresarial",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-009",
+    "categoria": "Crédito Empresarial",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-010",
+    "categoria": "Crédito Empresarial",
+    "prioridad": "Crítica",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "red",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-011",
+    "categoria": "Crédito Educativo",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 120,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-012",
+    "categoria": "Crédito Educativo",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-013",
+    "categoria": "Cuenta de Ahorro",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 168,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-014",
+    "categoria": "Cuenta de Ahorro",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-015",
+    "categoria": "Cuenta de Ahorro",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-016",
+    "categoria": "Cuenta de Ahorro",
+    "prioridad": "Crítica",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "red",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-017",
+    "categoria": "CDT",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 120,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-018",
+    "categoria": "CDT",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-019",
+    "categoria": "CDT",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-020",
+    "categoria": "Ahorro Programado",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-021",
+    "categoria": "Ahorro Programado",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-022",
+    "categoria": "Cuenta Corriente",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-023",
+    "categoria": "Cuenta Corriente",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-024",
+    "categoria": "Cuenta Corriente",
+    "prioridad": "Crítica",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "red",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-025",
+    "categoria": "App Móvil",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 120,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-026",
+    "categoria": "App Móvil",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 24,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-027",
+    "categoria": "App Móvil",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-028",
+    "categoria": "App Móvil",
+    "prioridad": "Crítica",
+    "predeterminada": false,
+    "sla_horas": 4,
+    "color_badge": "red",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-029",
+    "categoria": "Portal Web",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 24,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-030",
+    "categoria": "Portal Web",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-031",
+    "categoria": "Cajero Automático",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 24,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-032",
+    "categoria": "Cajero Automático",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-033",
+    "categoria": "Cajero Automático",
+    "prioridad": "Crítica",
+    "predeterminada": false,
+    "sla_horas": 4,
+    "color_badge": "red",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-034",
+    "categoria": "Banca Telefónica",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-035",
+    "categoria": "Banca Telefónica",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-036",
+    "categoria": "Atención Presencial",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 120,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-037",
+    "categoria": "Atención Presencial",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-038",
+    "categoria": "Atención Presencial",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-039",
+    "categoria": "Atención Telefónica",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-040",
+    "categoria": "Atención Telefónica",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-041",
+    "categoria": "Atención Virtual",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 24,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-042",
+    "categoria": "Atención Virtual",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-043",
+    "categoria": "Pago PSE",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 24,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-044",
+    "categoria": "Pago PSE",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-045",
+    "categoria": "Pago PSE",
+    "prioridad": "Crítica",
+    "predeterminada": false,
+    "sla_horas": 4,
+    "color_badge": "red",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-046",
+    "categoria": "Transferencias Nacionales",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 24,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-047",
+    "categoria": "Transferencias Nacionales",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-048",
+    "categoria": "Transferencias Nacionales",
+    "prioridad": "Crítica",
+    "predeterminada": false,
+    "sla_horas": 4,
+    "color_badge": "red",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-049",
+    "categoria": "Pago de Servicios Públicos",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-050",
+    "categoria": "Pago de Servicios Públicos",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-051",
+    "categoria": "Débito Automático",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-052",
+    "categoria": "Débito Automático",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-053",
+    "categoria": "Seguro de Vida",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-054",
+    "categoria": "Seguro de Vida",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-055",
+    "categoria": "Seguro de Desempleo",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-056",
+    "categoria": "Seguro de Desempleo",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 48,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-057",
+    "categoria": "Seguro de Hogar",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-058",
+    "categoria": "Seguro de Hogar",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 48,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-059",
+    "categoria": "Seguro Deudor",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-060",
+    "categoria": "Seguro Deudor",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-061",
+    "categoria": "Fondo de Inversión",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-062",
+    "categoria": "Fondo de Inversión",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-063",
+    "categoria": "Portafolio Personal",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-064",
+    "categoria": "Reporte en DataCrédito",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-065",
+    "categoria": "Reporte en DataCrédito",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-066",
+    "categoria": "Reporte en DataCrédito",
+    "prioridad": "Crítica",
+    "predeterminada": false,
+    "sla_horas": 8,
+    "color_badge": "red",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-067",
+    "categoria": "Reporte en TransUnion",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-068",
+    "categoria": "Reporte en TransUnion",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-069",
+    "categoria": "Consulta de Historia Crediticia",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-070",
+    "categoria": "Talleres Financieros",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 168,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-071",
+    "categoria": "Talleres Financieros",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-072",
+    "categoria": "Programa de Ahorro",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-073",
+    "categoria": "Vinculación de Asociado",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-074",
+    "categoria": "Vinculación de Asociado",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-075",
+    "categoria": "Actualización de Datos",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 120,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-076",
+    "categoria": "Actualización de Datos",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-077",
+    "categoria": "Retiro Voluntario",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-078",
+    "categoria": "Retiro Voluntario",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-079",
+    "categoria": "Gestión de Mora",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-080",
+    "categoria": "Gestión de Mora",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-081",
+    "categoria": "Acuerdo de Pago",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-082",
+    "categoria": "Acuerdo de Pago",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-083",
+    "categoria": "Reestructuración de Crédito",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-084",
+    "categoria": "Reestructuración de Crédito",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 48,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-085",
+    "categoria": "Certificado Tributario",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 168,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-086",
+    "categoria": "Certificado Tributario",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-087",
+    "categoria": "Certificado Tributario",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-088",
+    "categoria": "Extracto de Cuenta",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 120,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-089",
+    "categoria": "Extracto de Cuenta",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-090",
+    "categoria": "Paz y Salvo",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 120,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-091",
+    "categoria": "Paz y Salvo",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-092",
+    "categoria": "Paz y Salvo",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-093",
+    "categoria": "Constancia de Asociado",
+    "prioridad": "Baja",
+    "predeterminada": false,
+    "sla_horas": 120,
+    "color_badge": "green",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-094",
+    "categoria": "Constancia de Asociado",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 48,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-095",
+    "categoria": "Certificado de Ingresos",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-096",
+    "categoria": "Certificado de Ingresos",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-097",
+    "categoria": "Refinanciación de Crédito",
+    "prioridad": "Normal",
+    "predeterminada": true,
+    "sla_horas": 72,
+    "color_badge": "blue",
+    "estado": "activo"
+  },
+  {
+    "id": "cpc-098",
+    "categoria": "Refinanciación de Crédito",
+    "prioridad": "Alta",
+    "predeterminada": false,
+    "sla_horas": 24,
+    "color_badge": "orange",
+    "estado": "activo"
+  }
+]

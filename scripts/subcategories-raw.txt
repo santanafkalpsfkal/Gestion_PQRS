@@ -1,0 +1,125 @@
+Descuento no reconocido en cuota|Crédito de Consumo|Carlos Andrés Moreno
+Certificado de crédito vigente|Crédito de Consumo|Carlos Andrés Moreno
+Liquidación anticipada de crédito|Crédito de Consumo|Carlos Andrés Moreno
+Error en tasa de interés aplicada|Crédito de Consumo|Diana Carolina Ríos
+Cobro de seguro no autorizado|Crédito de Consumo|Felipe Augusto Bermúdez
+Solicitud de refinanciación|Crédito de Consumo|Carlos Andrés Moreno
+Tabla de amortización|Crédito de Consumo|Carlos Andrés Moreno
+Estudio de crédito vivienda|Crédito de Vivienda|Nohora Cecilia Bernal
+Demora en desembolso de vivienda|Crédito de Vivienda|Nohora Cecilia Bernal
+Error en amortización hipotecaria|Crédito de Vivienda|Nohora Cecilia Bernal
+Paz y salvo hipotecario|Crédito de Vivienda|Nohora Cecilia Bernal
+Levantamiento de hipoteca|Crédito de Vivienda|Oswaldo Enrique Pineda
+Solicitud de crédito para capital de trabajo|Crédito Empresarial|Fabio Alejandro Quintero
+Demora en aprobación empresarial|Crédito Empresarial|Fabio Alejandro Quintero
+Error en condiciones del crédito empresarial|Crédito Empresarial|Fabio Alejandro Quintero
+Solicitud de crédito educativo|Crédito Educativo|Carlos Andrés Moreno
+Demora en desembolso educativo|Crédito Educativo|Carlos Andrés Moreno
+Saldo incorrecto en cuenta|Cuenta de Ahorro|Marcela Suárez Peña
+Bloqueo de cuenta de ahorro|Cuenta de Ahorro|Marcela Suárez Peña
+Cobro de cuota de manejo no autorizado|Cuenta de Ahorro|Marcela Suárez Peña
+Movimiento no reconocido en cuenta|Cuenta de Ahorro|Andrés Felipe Gómez
+Solicitud de extracto de cuenta|Cuenta de Ahorro|Marcela Suárez Peña
+Apertura de cuenta de ahorro|Cuenta de Ahorro|Marcela Suárez Peña
+Renovación automática no autorizada de CDT|CDT|Marcela Suárez Peña
+Error en tasa de CDT|CDT|Camilo Ernesto Herrera
+Cancelación anticipada de CDT|CDT|Marcela Suárez Peña
+Descuento automático no realizado|Ahorro Programado|Marcela Suárez Peña
+Inconformidad con rendimientos|Ahorro Programado|Camilo Ernesto Herrera
+Cheque devuelto sin justificación|Cuenta Corriente|Jorge Iván Castillo
+Error en estado de cuenta corriente|Cuenta Corriente|Jorge Iván Castillo
+Error de inicio de sesión en app|App Móvil|Luisa Fernanda Vargas
+Funcionalidad no disponible en app|App Móvil|Luisa Fernanda Vargas
+App no carga o se cierra sola|App Móvil|Sebastián Arango Vélez
+Error en notificaciones push|App Móvil|Iván Darío Zapata
+Transacción fallida en app|App Móvil|Luisa Fernanda Vargas
+Sugerencia de nueva funcionalidad en app|App Móvil|Iván Darío Zapata
+No puede ingresar al portal web|Portal Web|Luisa Fernanda Vargas
+Error al descargar documentos en portal|Portal Web|Sebastián Arango Vélez
+Información desactualizada en portal|Portal Web|Iván Darío Zapata
+Sugerencia de mejora en portal web|Portal Web|Iván Darío Zapata
+Cajero retuvo tarjeta|Cajero Automático|Jorge Iván Castillo
+Retiro no acreditado en cajero|Cajero Automático|Jorge Iván Castillo
+Cajero fuera de servicio frecuente|Cajero Automático|Gustavo Adolfo Ramírez
+Tiempo de espera excesivo en línea|Banca Telefónica|Valentina Ospina Ríos
+Transacción telefónica no procesada|Banca Telefónica|Jorge Iván Castillo
+Tiempo de espera excesivo en oficina|Atención Presencial|Hernando José Pedraza
+Trato inadecuado por parte del asesor|Atención Presencial|Valentina Ospina Ríos
+Información incorrecta suministrada|Atención Presencial|Hernando José Pedraza
+Felicitación por excelente atención|Atención Presencial|Valentina Ospina Ríos
+Demora en trámite de documentos|Atención Presencial|Hernando José Pedraza
+Asesor no resolvió la consulta|Atención Telefónica|Valentina Ospina Ríos
+Llamada cortada sin solución|Atención Telefónica|Valentina Ospina Ríos
+Chat sin respuesta oportuna|Atención Virtual|Patricia Inés Agudelo
+Videollamada con problemas técnicos|Atención Virtual|Iván Darío Zapata
+Pago PSE no acreditado en destino|Pago PSE|Rodrigo Esteban Muñoz
+Débito PSE doble o duplicado|Pago PSE|Rodrigo Esteban Muñoz
+Pago PSE rechazado sin motivo|Pago PSE|Rodrigo Esteban Muñoz
+Solicitud de comprobante de pago PSE|Pago PSE|Rodrigo Esteban Muñoz
+Transferencia rechazada|Transferencias Nacionales|Jorge Iván Castillo
+Transferencia duplicada|Transferencias Nacionales|Jorge Iván Castillo
+Transferencia a cuenta equivocada|Transferencias Nacionales|Andrés Felipe Gómez
+Demora en acreditación de transferencia|Transferencias Nacionales|Jorge Iván Castillo
+Comprobante de transferencia|Transferencias Nacionales|Jorge Iván Castillo
+Pago de servicio no registrado|Pago de Servicios Públicos|Rodrigo Esteban Muñoz
+Cobro doble de servicio público|Pago de Servicios Públicos|Rodrigo Esteban Muñoz
+Débito automático no autorizado|Débito Automático|Marcela Suárez Peña
+Débito automático no ejecutado|Débito Automático|Marcela Suárez Peña
+Cobro de prima no autorizado|Seguro de Vida|Felipe Augusto Bermúdez
+Solicitud de información de póliza|Seguro de Vida|Mónica Alejandra Vega
+Reclamación de seguro de vida|Seguro de Vida|Felipe Augusto Bermúdez
+Activación de seguro de desempleo|Seguro de Desempleo|Felipe Augusto Bermúdez
+Rechazo de reclamación de desempleo|Seguro de Desempleo|Felipe Augusto Bermúdez
+Reclamación por daño en hogar|Seguro de Hogar|Mónica Alejandra Vega
+Cobro de prima de hogar no autorizado|Seguro de Hogar|Felipe Augusto Bermúdez
+Cobro de seguro deudor incorrecto|Seguro Deudor|Felipe Augusto Bermúdez
+Cancelación de seguro deudor|Seguro Deudor|Felipe Augusto Bermúdez
+Inconformidad con rendimientos del fondo|Fondo de Inversión|Germán Augusto Salazar
+Solicitud de retiro del fondo|Fondo de Inversión|Camilo Ernesto Herrera
+Error en valoración del portafolio|Portafolio Personal|Germán Augusto Salazar
+Solicitud de asesoría de inversión|Portafolio Personal|Camilo Ernesto Herrera
+Reporte negativo incorrecto en DataCrédito|Reporte en DataCrédito|Claudia Esperanza Niño
+Solicitud de eliminación de reporte|Reporte en DataCrédito|Claudia Esperanza Niño
+Demora en actualización de reporte|Reporte en DataCrédito|Claudia Esperanza Niño
+Inconformidad con tiempo de corrección|Reporte en DataCrédito|Claudia Esperanza Niño
+Reporte negativo incorrecto en TransUnion|Reporte en TransUnion|Claudia Esperanza Niño
+Solicitud de corrección en TransUnion|Reporte en TransUnion|Claudia Esperanza Niño
+Solicitud de historia crediticia|Consulta de Historia Crediticia|Claudia Esperanza Niño
+Inconformidad con historia crediticia|Consulta de Historia Crediticia|Natalia Johanna Pardo
+Inscripción a taller financiero|Talleres Financieros|Ximena Patricia Lozano
+Solicitud de material educativo|Talleres Financieros|Ximena Patricia Lozano
+Inscripción a programa de ahorro|Programa de Ahorro|Ximena Patricia Lozano
+Demora en proceso de vinculación|Vinculación de Asociado|Patricia Inés Agudelo
+Documentación rechazada en vinculación|Vinculación de Asociado|Patricia Inés Agudelo
+Actualización de correo electrónico|Actualización de Datos|Patricia Inés Agudelo
+Actualización de dirección y teléfono|Actualización de Datos|Patricia Inés Agudelo
+Cambio de datos bancarios|Actualización de Datos|Marcela Suárez Peña
+Actualización de número de celular|Actualización de Datos|Patricia Inés Agudelo
+Solicitud de retiro voluntario|Retiro Voluntario|Oswaldo Enrique Pineda
+Demora en devolución de aportes|Retiro Voluntario|Mauricio León Salcedo
+Cobro de mora incorrecto|Gestión de Mora|Esperanza del Carmen Ruiz
+Inconformidad con gestión de cobranza|Gestión de Mora|Esperanza del Carmen Ruiz
+Llamadas de cobranza inapropiadas|Gestión de Mora|Esperanza del Carmen Ruiz
+Solicitud de paz y salvo de mora|Gestión de Mora|Esperanza del Carmen Ruiz
+Solicitud de acuerdo de pago|Acuerdo de Pago|Esperanza del Carmen Ruiz
+Incumplimiento de acuerdo por la cooperativa|Acuerdo de Pago|Esperanza del Carmen Ruiz
+Solicitud de reestructuración de crédito|Reestructuración de Crédito|Adriana Milena Cortés
+Demora en proceso de reestructuración|Reestructuración de Crédito|Adriana Milena Cortés
+Certificado de intereses pagados|Certificado Tributario|Beatriz Elena Cardona
+Certificado de retención en la fuente|Certificado Tributario|Beatriz Elena Cardona
+Certificado de GMF (4x1000)|Certificado Tributario|Beatriz Elena Cardona
+Extracto de cuenta de ahorro|Extracto de Cuenta|Marcela Suárez Peña
+Extracto de crédito|Extracto de Cuenta|Carlos Andrés Moreno
+Extracto de CDT|Extracto de Cuenta|Marcela Suárez Peña
+Paz y salvo de crédito de consumo|Paz y Salvo|Carlos Andrés Moreno
+Paz y salvo de crédito de vivienda|Paz y Salvo|Nohora Cecilia Bernal
+Paz y salvo general de obligaciones|Paz y Salvo|Carlos Andrés Moreno
+Constancia de vinculación activa|Constancia de Asociado|Patricia Inés Agudelo
+Constancia de antigüedad como asociado|Constancia de Asociado|Patricia Inés Agudelo
+Certificado de ingresos y retenciones|Certificado de Ingresos|Beatriz Elena Cardona
+Certificado de aportes sociales|Certificado de Ingresos|Beatriz Elena Cardona
+Solicitud de ampliación de plazo|Refinanciación de Crédito|Carlos Andrés Moreno
+Solicitud de período de gracia|Refinanciación de Crédito|Carlos Andrés Moreno
+Inconformidad con condiciones de refinanciación|Refinanciación de Crédito|Diana Carolina Ríos
+Inconformidad con cuota calculada|Crédito de Consumo|Diana Carolina Ríos
+Oficina cerrada en horario de atención|Atención Presencial|Hernando José Pedraza

@@ -1,0 +1,7 @@
+[
+  { "id": "ct-001", "nombre": "Felicitación", "estado": "activo" },
+  { "id": "ct-002", "nombre": "Petición", "estado": "activo" },
+  { "id": "ct-003", "nombre": "Queja", "estado": "activo" },
+  { "id": "ct-004", "nombre": "Reclamo", "estado": "activo" },
+  { "id": "ct-005", "nombre": "Sugerencia", "estado": "activo" }
+]

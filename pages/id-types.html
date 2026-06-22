@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Parametrización de tipos de identificación - Gestión PQRS">
+  <title>Tipos de Identificación | Gestión PQRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/components.css" rel="stylesheet">
+  <link href="../assets/css/pages.css" rel="stylesheet">
+  <link href="../assets/css/responsive.css" rel="stylesheet">
+</head>
+<body class="page-app page-services page-id-types">
+
+  <div class="app-layout app-layout--triple">
+    <div id="sidebar-container"></div>
+    <div id="param-submenu-container"></div>
+
+    <main class="app-main app-main--triple" role="main">
+      <div id="navbar-container"></div>
+
+      <div class="services-content">
+
+        <nav class="services-breadcrumb" aria-label="Migas de pan">
+          <span>Parametrización</span>
+          <span class="services-breadcrumb__sep" aria-hidden="true">/</span>
+          <span class="services-breadcrumb__current">Tipos de Identificación</span>
+        </nav>
+
+        <h1 class="services-page-title">Tipos de Identificación</h1>
+
+        <section class="services-card" aria-label="Listado de tipos de identificación">
+
+          <div class="services-card__header">
+            <div class="services-card__intro">
+              <h2 class="services-card__title">Tipos de Identificación</h2>
+              <p class="services-card__desc">Documentos de identidad aceptados para el registro de asociados.</p>
+            </div>
+            <button type="button" class="btn btn-create-service" id="btn-create-id-type">
+              <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              <span>Crear tipo</span>
+            </button>
+          </div>
+
+          <div class="services-card__toolbar">
+            <label for="search-id-types" class="visually-hidden">Buscar tipos de identificación</label>
+            <div class="services-search">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <input type="search" class="form-control" id="search-id-types"
+                placeholder="Buscar..." aria-label="Buscar tipos de identificación">
+            </div>
+            <div class="segmented-control" role="group" aria-label="Filtrar por estado">
+              <button type="button" class="segmented-btn active" data-filter="todos">Todos</button>
+              <button type="button" class="segmented-btn" data-filter="activos">Activos</button>
+              <button type="button" class="segmented-btn" data-filter="inactivos">Inactivos</button>
+            </div>
+          </div>
+
+          <div class="services-table-wrap">
+            <div class="table-responsive">
+              <table class="table services-table id-types-table mb-0" id="id-types-table">
+                <thead><tr></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <div id="id-types-empty" class="services-empty d-none" role="status">
+              <i class="bi bi-person-vcard services-empty__icon" aria-hidden="true"></i>
+              <p class="services-empty__title">No se encontraron tipos de identificación</p>
+            </div>
+          </div>
+
+          <footer class="services-card__footer">
+            <span class="services-footer-meta" id="id-types-showing">Mostrando 0 de 0 registros</span>
+            <span class="services-footer-meta" id="id-types-stats">0 activos · 0 inactivos</span>
+          </footer>
+
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="app-toast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header">
+        <i class="bi bi-check-circle-fill text-success me-2" id="toast-icon" aria-hidden="true"></i>
+        <strong class="me-auto">Gestión PQRS</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+      <div class="toast-body" id="toast-message"></div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/data/admin-catalogs.seed.js"></script>
+  <script src="../assets/js/services/storage.service.js"></script>
+  <script src="../assets/js/services/auth.service.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/components/param-submenu.js"></script>
+  <script src="../assets/js/components/modal.js"></script>
+  <script src="../assets/js/components/table.js"></script>
+  <script src="../assets/js/modules/id-types.js"></script>
+</body>
+</html>

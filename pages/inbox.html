@@ -1,0 +1,214 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bandeja de casos - SCKsystems FPQRS">
+  <title>Bandeja de Casos | Gestión PQRS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/components.css" rel="stylesheet">
+  <link href="../assets/css/pages.css" rel="stylesheet">
+  <link href="../assets/css/responsive.css" rel="stylesheet">
+</head>
+<body class="page-app page-inbox">
+
+  <div class="app-layout">
+    <div id="sidebar-container"></div>
+
+    <main class="app-main" role="main">
+      <div id="navbar-container"></div>
+
+      <div class="app-content">
+
+        <header class="inbox-page-header">
+          <div class="inbox-page-header__left">
+            <h1 class="inbox-page-title">Bandeja de Casos</h1>
+            <p class="inbox-page-meta" id="inbox-updated">Gestión de casos FPQRS — Actualizado: —</p>
+          </div>
+          <div class="inbox-page-header__actions">
+            <button type="button" class="btn btn-header-action" id="btn-export-top">
+              <i class="bi bi-download" aria-hidden="true"></i>
+              <span>Exportar</span>
+            </button>
+            <button type="button" class="btn btn-header-action" id="btn-refresh">
+              <i class="bi bi-arrow-clockwise" aria-hidden="true"></i>
+              <span>Actualizar</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="kpi-grid" aria-label="Métricas de casos">
+          <article class="kpi-card activos">
+            <div class="kpi-icon" aria-hidden="true"><i class="bi bi-folder2-open"></i></div>
+            <p class="kpi-value" id="metric-activos">125</p>
+            <p class="kpi-label">Casos activos</p>
+            <p class="kpi-desc">En proceso de gestión</p>
+          </article>
+
+          <article class="kpi-card vencidos">
+            <span class="kpi-alert-dot" aria-hidden="true"></span>
+            <div class="kpi-icon" aria-hidden="true"><i class="bi bi-exclamation-triangle"></i></div>
+            <p class="kpi-value kpi-value--danger" id="metric-sla">111</p>
+            <p class="kpi-label">SLA vencido</p>
+            <p class="kpi-desc">Requieren atención urgente</p>
+          </article>
+
+          <article class="kpi-card proximos">
+            <div class="kpi-icon" aria-hidden="true"><i class="bi bi-clock-history"></i></div>
+            <p class="kpi-value kpi-value--warning" id="metric-proximo">2</p>
+            <p class="kpi-label">Próximos a vencer</p>
+            <p class="kpi-desc">Vencen en las próximas 24 horas</p>
+          </article>
+
+          <article class="kpi-card cerrados">
+            <div class="kpi-icon" aria-hidden="true"><i class="bi bi-check-circle"></i></div>
+            <p class="kpi-value kpi-value--success" id="metric-cerrados">1</p>
+            <p class="kpi-label">Cerrados hoy</p>
+            <p class="kpi-desc">Resueltos en el día</p>
+          </article>
+        </section>
+
+        <section class="toolbar-section" aria-label="Herramientas de búsqueda">
+          <div class="toolbar-row">
+            <label for="search-cases" class="visually-hidden">Buscar casos</label>
+            <div class="toolbar-search">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <input type="search" class="form-control" id="search-cases"
+                placeholder="Buscar por radicado o nombre del asociado..." aria-label="Buscar casos">
+            </div>
+            <div class="search-filters-actions">
+              <button type="button" class="btn btn-filtros" id="btn-filtros" aria-expanded="false" aria-controls="panel-filtros">
+                <i class="bi bi-funnel" aria-hidden="true"></i>
+                <span>Filtros</span>
+                <span id="badge-filtros-activos" class="badge-count hidden" aria-hidden="true">0</span>
+              </button>
+              <button type="button" class="btn btn-quitar-filtros hidden" id="btn-quitar-filtros">
+                <i class="bi bi-x-lg" aria-hidden="true"></i>
+                <span>Quitar filtros</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <div id="panel-filtros" class="panel-filtros" aria-hidden="true">
+          <div class="filtros-grid">
+            <div class="filtro-item">
+              <label for="filtro-estado">ESTADO</label>
+              <select id="filtro-estado" class="filtro-select" aria-label="Filtrar por estado">
+                <option value="todos">Todos</option>
+              </select>
+            </div>
+
+            <div class="filtro-item">
+              <label for="filtro-tipo">TIPO DE CASO</label>
+              <select id="filtro-tipo" class="filtro-select" aria-label="Filtrar por tipo de caso">
+                <option value="todos">Todos</option>
+              </select>
+            </div>
+
+            <div class="filtro-item">
+              <label for="filtro-servicio">SERVICIO</label>
+              <select id="filtro-servicio" class="filtro-select" aria-label="Filtrar por servicio">
+                <option value="todos">Todos</option>
+              </select>
+            </div>
+
+            <div class="filtro-item">
+              <label for="filtro-responsable">RESPONSABLE</label>
+              <select id="filtro-responsable" class="filtro-select" aria-label="Filtrar por responsable">
+                <option value="todos">Todos</option>
+              </select>
+            </div>
+
+            <div class="filtro-item filtro-item--prioridad">
+              <label for="filtro-prioridad">PRIORIDAD</label>
+              <select id="filtro-prioridad" class="filtro-select" aria-label="Filtrar por prioridad">
+                <option value="todas">Todas</option>
+              </select>
+            </div>
+
+            <div class="filtro-item sla-checkboxes filtro-item--sla">
+              <span class="filtro-item__label">SLA</span>
+              <div class="checkbox-group">
+                <label class="chk-label text-rojo" for="chk-vencidos">
+                  <input type="checkbox" id="chk-vencidos">
+                  <span>Solo vencidos</span>
+                </label>
+                <label class="chk-label text-naranja" for="chk-proximos">
+                  <input type="checkbox" id="chk-proximos">
+                  <span>Próximos a vencer</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="inbox-table-card" aria-label="Listado de casos">
+          <div class="table-responsive-container inbox-table-wrap" id="inbox-table-wrap">
+            <table class="table app-table inbox-cases-table tabla-casos mb-0" id="cases-table">
+              <colgroup>
+                <col class="col-inb-radicado">
+                <col class="col-inb-fecha">
+                <col class="col-inb-tipo">
+                <col class="col-inb-servicio">
+                <col class="col-inb-categoria">
+                <col class="col-inb-subcategoria">
+                <col class="col-inb-asociado">
+                <col class="col-inb-responsable">
+                <col class="col-inb-prioridad">
+                <col class="col-inb-estado">
+                <col class="col-inb-limite">
+                <col class="col-inb-semaforo">
+                <col class="col-inb-accion">
+              </colgroup>
+              <thead><tr></tr></thead>
+              <tbody id="tabla-casos-body"></tbody>
+            </table>
+          </div>
+          <div id="empty-state-container" class="inbox-empty-state is-hidden" role="status">
+            <div class="empty-box">
+              <div class="empty-icon" aria-hidden="true"><i class="bi bi-inbox"></i></div>
+              <p class="empty-title">No se encontraron casos</p>
+              <p class="empty-subtitle">No tienes asignaciones pendientes en este momento.</p>
+            </div>
+          </div>
+          <footer class="table-footer-pagination" id="inbox-pagination">
+            <span class="table-footer-pagination__info" id="inbox-pagination-info">Mostrando 1 a 10 de 50 registros</span>
+            <div class="pagination-controls" id="inbox-pagination-controls" role="navigation" aria-label="Paginación de casos"></div>
+          </footer>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="app-toast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header">
+        <i class="bi bi-check-circle-fill text-success me-2" id="toast-icon" aria-hidden="true"></i>
+        <strong class="me-auto">Gestión PQRS</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+      <div class="toast-body" id="toast-message"></div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/data/admin-catalogs.seed.js"></script>
+  <script src="../assets/js/data/inbox-cases.seed.js"></script>
+  <script src="../assets/js/services/storage.service.js"></script>
+  <script src="../assets/js/services/auth.service.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/components/navbar.js"></script>
+  <script src="../assets/js/components/sidebar.js"></script>
+  <script src="../assets/js/components/modal.js"></script>
+  <script src="../assets/js/components/table.js"></script>
+  <script src="../assets/js/modules/inbox.js"></script>
+</body>
+</html>

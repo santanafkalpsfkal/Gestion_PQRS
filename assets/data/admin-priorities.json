@@ -1,0 +1,6 @@
+[
+  { "id": "prt-001", "nombre": "Baja", "descripcion": "Casos sin urgencia inmediata", "color_badge": "green", "estado": "activo" },
+  { "id": "prt-002", "nombre": "Normal", "descripcion": "Casos estándar de atención", "color_badge": "blue", "estado": "activo" },
+  { "id": "prt-003", "nombre": "Alta", "descripcion": "Casos que requieren atención prioritaria", "color_badge": "orange", "estado": "activo" },
+  { "id": "prt-004", "nombre": "Crítica", "descripcion": "Casos de máxima urgencia con impacto financiero", "color_badge": "red", "estado": "activo" }
+]

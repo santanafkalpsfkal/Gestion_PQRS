@@ -1,0 +1,23 @@
+[
+  {
+    "id": "usr-admin",
+    "name": "Sofía Martínez",
+    "email": "admin@coopfinanzas.com.co",
+    "password": "Admin@2026!",
+    "role": "administrador"
+  },
+  {
+    "id": "usr-operador",
+    "name": "Valentina Ospina Ríos",
+    "email": "operador@coopfinanzas.com.co",
+    "password": "Oper@2026!",
+    "role": "operador"
+  },
+  {
+    "id": "usr-supervisor",
+    "name": "Supervisor",
+    "email": "supervisor@coopfinanzas.com.co",
+    "password": "Super@2026!",
+    "role": "supervisor"
+  }
+]

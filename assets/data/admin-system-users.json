@@ -1,0 +1,14 @@
+[
+  { "id": "usr-sys-001", "iniciales": "VO", "nombre": "Valentina Ospina Ríos", "correo": "v.ospina@cooperativa.com.co", "rol": "operador", "estado": "activo" },
+  { "id": "usr-sys-002", "iniciales": "CM", "nombre": "Carlos Andrés Moreno", "correo": "c.moreno@cooperativa.com.co", "rol": "operador", "estado": "activo" },
+  { "id": "usr-sys-003", "iniciales": "LV", "nombre": "Luisa Fernanda Vargas", "correo": "l.vargas@cooperativa.com.co", "rol": "operador", "estado": "activo" },
+  { "id": "usr-sys-004", "iniciales": "SM", "nombre": "Sofía Martínez Torres", "correo": "s.martinez@cooperativa.com.co", "rol": "administrador", "estado": "activo" },
+  { "id": "usr-sys-005", "iniciales": "RP", "nombre": "Ricardo Peña Montoya", "correo": "r.pena@cooperativa.com.co", "rol": "supervisor", "estado": "activo" },
+  { "id": "usr-sys-006", "iniciales": "JC", "nombre": "Jorge Iván Castillo", "correo": "j.castillo@cooperativa.com.co", "rol": "operador", "estado": "activo" },
+  { "id": "usr-sys-007", "iniciales": "MS", "nombre": "Marcela Suárez Peña", "correo": "m.suarez@cooperativa.com.co", "rol": "operador", "estado": "activo" },
+  { "id": "usr-sys-008", "iniciales": "AG", "nombre": "Andrés Felipe Gómez", "correo": "a.gomez@cooperativa.com.co", "rol": "operador", "estado": "activo" },
+  { "id": "usr-sys-009", "iniciales": "DR", "nombre": "Diana Carolina Ríos", "correo": "d.rios@cooperativa.com.co", "rol": "operador", "estado": "activo" },
+  { "id": "usr-sys-010", "iniciales": "RM", "nombre": "Rodrigo Esteban Muñoz", "correo": "r.munoz@cooperativa.com.co", "rol": "operador", "estado": "activo" },
+  { "id": "usr-sys-011", "iniciales": "CN", "nombre": "Claudia Esperanza Niño", "correo": "c.nino@cooperativa.com.co", "rol": "operador", "estado": "activo" },
+  { "id": "usr-sys-012", "iniciales": "NB", "nombre": "Nohora Cecilia Bernal", "correo": "n.bernal@cooperativa.com.co", "rol": "operador", "estado": "activo" }
+]

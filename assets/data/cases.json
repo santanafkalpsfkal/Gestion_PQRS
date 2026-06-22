@@ -1,0 +1,207 @@
+[
+  {
+    "id": "case-001",
+    "radicado": "FPQRS-2026-00001",
+    "fecha": "2026-01-15T10:30:00",
+    "tipo": "peticion",
+    "servicioId": "srv-001",
+    "servicio": "Créditos",
+    "categoriaId": "cat-001",
+    "categoria": "Solicitud de crédito",
+    "subcategoriaId": "sub-001",
+    "subcategoria": "Crédito de libranza",
+    "asociado": "Juan Pérez García",
+    "tipoIdentificacion": "CC",
+    "numeroIdentificacion": "1234567890",
+    "correo": "juan.perez@email.com",
+    "celular": "3001234567",
+    "responsable": "Carlos Mendoza",
+    "estado": "activo",
+    "prioridad": "alta",
+    "slaVencido": false,
+    "proximoVencer": true,
+    "cerradoHoy": false,
+    "descripcion": "Solicitud de crédito de libranza por $15.000.000 para consolidación de deudas.",
+    "observaciones": [
+      {
+        "id": "obs-001",
+        "fecha": "2026-01-15T11:00:00",
+        "autor": "Carlos Mendoza",
+        "texto": "Documentación recibida. En revisión por área de crédito."
+      }
+    ],
+    "historial": [
+      {
+        "id": "hist-001",
+        "fecha": "2026-01-15T10:30:00",
+        "accion": "Caso radicado",
+        "usuario": "Sistema",
+        "detalle": "Registro inicial del caso FPQRS-2026-00001"
+      },
+      {
+        "id": "hist-002",
+        "fecha": "2026-01-15T11:00:00",
+        "accion": "Asignación",
+        "usuario": "Carlos Mendoza",
+        "detalle": "Caso asignado al responsable Carlos Mendoza"
+      }
+    ]
+  },
+  {
+    "id": "case-002",
+    "radicado": "FPQRS-2026-00002",
+    "fecha": "2026-01-14T14:20:00",
+    "tipo": "queja",
+    "servicioId": "srv-004",
+    "servicio": "Servicio al Asociado",
+    "categoriaId": "cat-006",
+    "categoria": "Atención general",
+    "subcategoriaId": "sub-012",
+    "subcategoria": "Certificaciones",
+    "asociado": "Laura Méndez Ruiz",
+    "tipoIdentificacion": "CC",
+    "numeroIdentificacion": "9876543210",
+    "correo": "laura.mendez@email.com",
+    "celular": "3109876543",
+    "responsable": "Ana Torres",
+    "estado": "activo",
+    "prioridad": "media",
+    "slaVencido": true,
+    "proximoVencer": false,
+    "cerradoHoy": false,
+    "descripcion": "Demora en la entrega de certificado de afiliación solicitado hace 8 días hábiles.",
+    "observaciones": [],
+    "historial": [
+      {
+        "id": "hist-003",
+        "fecha": "2026-01-14T14:20:00",
+        "accion": "Caso radicado",
+        "usuario": "Sistema",
+        "detalle": "Registro inicial del caso FPQRS-2026-00002"
+      }
+    ]
+  },
+  {
+    "id": "case-003",
+    "radicado": "FPQRS-2026-00003",
+    "fecha": "2026-01-13T08:00:00",
+    "tipo": "reclamo",
+    "servicioId": "srv-003",
+    "servicio": "Cartera",
+    "categoriaId": "cat-005",
+    "categoria": "Cobranza",
+    "subcategoriaId": "sub-011",
+    "subcategoria": "Reporte a centrales",
+    "asociado": "Roberto Silva Castro",
+    "tipoIdentificacion": "CC",
+    "numeroIdentificacion": "5554443332",
+    "correo": "roberto.silva@email.com",
+    "celular": "3205551234",
+    "responsable": "María González",
+    "estado": "cerrado",
+    "prioridad": "alta",
+    "slaVencido": false,
+    "proximoVencer": false,
+    "cerradoHoy": true,
+    "descripcion": "Reclamo por reporte negativo en centrales de riesgo sin notificación previa.",
+    "observaciones": [
+      {
+        "id": "obs-002",
+        "fecha": "2026-01-13T16:00:00",
+        "autor": "María González",
+        "texto": "Se verificó el proceso. Reporte corregido y notificación enviada al asociado."
+      }
+    ],
+    "historial": [
+      {
+        "id": "hist-004",
+        "fecha": "2026-01-13T08:00:00",
+        "accion": "Caso radicado",
+        "usuario": "Sistema",
+        "detalle": "Registro inicial del caso FPQRS-2026-00003"
+      },
+      {
+        "id": "hist-005",
+        "fecha": "2026-01-13T16:00:00",
+        "accion": "Caso cerrado",
+        "usuario": "María González",
+        "detalle": "Caso resuelto satisfactoriamente"
+      }
+    ]
+  },
+  {
+    "id": "case-004",
+    "radicado": "FPQRS-2026-00004",
+    "fecha": "2026-01-16T11:00:00",
+    "tipo": "sugerencia",
+    "servicioId": "srv-005",
+    "servicio": "Tecnología",
+    "categoriaId": "cat-007",
+    "categoria": "Plataforma digital",
+    "subcategoriaId": "sub-015",
+    "subcategoria": "Acceso a portal web",
+    "asociado": "Diana Castro López",
+    "tipoIdentificacion": "CC",
+    "numeroIdentificacion": "1112223334",
+    "correo": "diana.castro@email.com",
+    "celular": "3157778899",
+    "responsable": "Carlos Mendoza",
+    "estado": "activo",
+    "prioridad": "baja",
+    "slaVencido": false,
+    "proximoVencer": true,
+    "cerradoHoy": false,
+    "descripcion": "Sugerencia de implementar autenticación biométrica en la aplicación móvil.",
+    "observaciones": [],
+    "historial": [
+      {
+        "id": "hist-006",
+        "fecha": "2026-01-16T11:00:00",
+        "accion": "Caso radicado",
+        "usuario": "Sistema",
+        "detalle": "Registro inicial del caso FPQRS-2026-00004"
+      }
+    ]
+  },
+  {
+    "id": "case-005",
+    "radicado": "FPQRS-2026-00005",
+    "fecha": "2026-01-12T16:30:00",
+    "tipo": "peticion",
+    "servicioId": "srv-002",
+    "servicio": "Ahorros",
+    "categoriaId": "cat-004",
+    "categoria": "Retiros y consignaciones",
+    "subcategoriaId": "sub-009",
+    "subcategoria": "Transferencia entre cuentas",
+    "asociado": "Felipe Ortiz Ramírez",
+    "tipoIdentificacion": "CC",
+    "numeroIdentificacion": "7778889990",
+    "correo": "felipe.ortiz@email.com",
+    "celular": "3186665544",
+    "responsable": "Ana Torres",
+    "estado": "activo",
+    "prioridad": "media",
+    "slaVencido": false,
+    "proximoVencer": false,
+    "cerradoHoy": false,
+    "descripcion": "Solicitud de habilitación de transferencias entre cuentas de ahorro programado.",
+    "observaciones": [
+      {
+        "id": "obs-003",
+        "fecha": "2026-01-13T09:00:00",
+        "autor": "Ana Torres",
+        "texto": "Pendiente validación de identidad del asociado."
+      }
+    ],
+    "historial": [
+      {
+        "id": "hist-007",
+        "fecha": "2026-01-12T16:30:00",
+        "accion": "Caso radicado",
+        "usuario": "Sistema",
+        "detalle": "Registro inicial del caso FPQRS-2026-00005"
+      }
+    ]
+  }
+]
