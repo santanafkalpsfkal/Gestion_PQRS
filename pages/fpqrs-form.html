@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Registrar caso FPQRS - SCKsystems Portal de Atención al Asociado">
-  <title>Registrar caso FPQRS | SCKsystems</title>
+  <meta name="description" content="Demo Sistema PQRS — Powered by SCKora Systems">
+  <title>Demo Sistema PQRS | SCKora Systems</title>
+  <link rel="icon" type="image/png" href="../assets/img/Icon_SCKora.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,6 +15,8 @@
   <link href="../assets/css/components.css" rel="stylesheet">
   <link href="../assets/css/pages.css" rel="stylesheet">
   <link href="../assets/css/responsive.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/driver.js@1.3.5/dist/driver.css">
+  <link href="../assets/css/virtualito.css" rel="stylesheet">
 </head>
 <body class="page-fpqrs">
 
@@ -23,7 +26,7 @@
       <div id="sidebar-container"></div>
       <main class="app-main" role="main">
         <div id="navbar-container"></div>
-        <div class="app-content fpqrs-admin-content">
+        <div class="app-content fpqrs-admin-content" data-tour="ciudadanos">
           <div id="form-content-admin"></div>
         </div>
       </main>
@@ -31,7 +34,7 @@
   </div>
 
   <!-- Layout público -->
-  <div id="public-layout">
+  <div id="public-layout" data-tour="ciudadanos">
     <header class="fpqrs-portal-header" role="banner">
       <div class="container fpqrs-portal-header__container">
         <div class="fpqrs-portal-header__inner">
@@ -40,14 +43,14 @@
               <div class="fpqrs-portal-logo-row">
                 <img
                   src="../assets/img/Logo_SCKora_Red_Socia.png"
-                  alt="SCKsystems"
+                  alt="SCKora Systems"
                   class="fpqrs-portal-logo"
                   width="44"
                   height="44"
                 >
-                <span class="fpqrs-portal-logo-text">Gestión PQRS</span>
+                <span class="fpqrs-portal-logo-text">Demo Sistema PQRS</span>
               </div>
-              <p class="fpqrs-portal-subtitle">SCKsystems — Portal de Atención al Cliente</p>
+              <p class="fpqrs-portal-subtitle">Powered by SCKora Systems — Portal de Atención al Ciudadano</p>
             </div>
           </div>
           <div class="fpqrs-service-status" role="status" aria-live="polite">
@@ -358,5 +361,14 @@
     });
   </script>
   <script src="../assets/js/modules/fpqrs-form.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/driver.js@1.3.5/dist/driver.js.iife.js"></script>
+  <script src="../assets/js/virtualito/branding.js"></script>
+  <script src="../assets/js/virtualito/tour-data.js"></script>
+  <script src="../assets/js/virtualito/chat-knowledge.js"></script>
+  <script src="../assets/js/virtualito/chat-engine.js"></script>
+  <script src="../assets/js/virtualito/store.js"></script>
+  <script src="../assets/js/virtualito/tour.js"></script>
+  <script src="../assets/js/virtualito/ui.js"></script>
+  <script src="../assets/js/virtualito/virtualito.js"></script>
 </body>
 </html>

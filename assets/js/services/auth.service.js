@@ -1,6 +1,7 @@
 ﻿/**
  * Servicio de autenticación.
  * Gestiona sesión con localStorage.currentUser
+ * Roles demo: Ciudadano, Funcionario, Administrador (simulados).
  */
 const AuthService = (function () {
   'use strict';
@@ -18,18 +19,33 @@ const AuthService = (function () {
       role: 'administrador'
     },
     {
-      id: 'usr-operador',
+      id: 'usr-funcionario',
       name: 'Valentina Ospina Ríos',
       email: 'operador@SCKsystems.com.co',
       password: 'Oper@2026!',
-      role: 'operador'
+      role: 'funcionario'
     },
     {
-      id: 'usr-supervisor',
+      id: 'usr-ciudadano',
+      name: 'Carlos Pérez Ciudadano',
+      email: 'ciudadano@SCKsystems.com.co',
+      password: 'Ciudadano@2026!',
+      role: 'ciudadano'
+    },
+    /* Compatibilidad con credenciales previas del demo */
+    {
+      id: 'usr-operador-legacy',
+      name: 'Valentina Ospina Ríos',
+      email: 'funcionario@SCKsystems.com.co',
+      password: 'Funcionario@2026!',
+      role: 'funcionario'
+    },
+    {
+      id: 'usr-supervisor-legacy',
       name: 'Supervisor',
       email: 'supervisor@SCKsystems.com.co',
       password: 'Super@2026!',
-      role: 'supervisor'
+      role: 'funcionario'
     }
   ];
 
@@ -74,8 +90,20 @@ const AuthService = (function () {
     return user !== null && user.role === 'administrador';
   }
 
+  function isCiudadano() {
+    const user = getCurrentUser();
+    return user !== null && user.role === 'ciudadano';
+  }
+
+  function isFuncionario() {
+    const user = getCurrentUser();
+    return user !== null && (user.role === 'funcionario' || user.role === 'operador' || user.role === 'supervisor');
+  }
+
   function getHomePage() {
-    return isAdmin() ? 'services.html' : 'inbox.html';
+    if (isAdmin()) return 'services.html';
+    if (isCiudadano()) return 'fpqrs-form.html';
+    return 'inbox.html';
   }
 
   function getRememberedEmail() {
@@ -91,13 +119,6 @@ const AuthService = (function () {
     }
   }
 
-  /**
-   * Busca usuario por credenciales.
-   * @param {Array} users
-   * @param {string} email
-   * @param {string} password
-   * @returns {Object|null}
-   */
   function findUser(users, email, password) {
     const normalizedEmail = email.trim().toLowerCase();
     return users.find(function (item) {
@@ -105,24 +126,26 @@ const AuthService = (function () {
     }) || null;
   }
 
-  /**
-   * Valida credenciales contra users.json con respaldo local.
-   * @param {string} email
-   * @param {string} password
-   * @returns {Promise<Object|null>}
-   */
+  function normalizeRole(user) {
+    if (!user) return null;
+    if (user.role === 'operador' || user.role === 'supervisor') {
+      return Object.assign({}, user, { role: 'funcionario' });
+    }
+    return user;
+  }
+
   function login(email, password) {
     if (typeof StorageService !== 'undefined') {
       return StorageService.getUsers()
         .then(function (users) {
-          return findUser(users, email, password) || findUser(USERS, email, password);
+          return normalizeRole(findUser(users, email, password) || findUser(USERS, email, password));
         })
         .catch(function () {
-          return findUser(USERS, email, password);
+          return normalizeRole(findUser(USERS, email, password));
         });
     }
 
-    return Promise.resolve(findUser(USERS, email, password));
+    return Promise.resolve(normalizeRole(findUser(USERS, email, password)));
   }
 
   return {
@@ -131,6 +154,8 @@ const AuthService = (function () {
     clearSession: clearSession,
     isAuthenticated: isAuthenticated,
     isAdmin: isAdmin,
+    isCiudadano: isCiudadano,
+    isFuncionario: isFuncionario,
     getHomePage: getHomePage,
     getRememberedEmail: getRememberedEmail,
     login: login

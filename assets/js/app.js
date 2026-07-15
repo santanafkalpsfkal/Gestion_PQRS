@@ -1,5 +1,5 @@
 ﻿/**
- * Aplicación global SCKsystems FPQRS.
+ * Aplicación global Demo Sistema PQRS — SCKora Systems.
  */
 const App = (function ($) {
   'use strict';

@@ -74,6 +74,7 @@ body.sidebar-collapsed {
 }
 
 body.sidebar-collapsed .sidebar-brand-text,
+body.sidebar-collapsed .sidebar-brand-sub,
 body.sidebar-collapsed .sidebar-link-text,
 body.sidebar-collapsed .sidebar-section-label,
 body.sidebar-collapsed .profile-info,
@@ -183,11 +184,27 @@ body.sidebar-collapsed .sidebar-collapse-btn {
 
 .sidebar-brand-text {
   font-family: var(--font-brand);
-  font-size: 1.05rem;
+  font-size: 0.95rem;
   font-weight: 700;
   color: #ffffff;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.sidebar-brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.sidebar-brand-sub {
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.72);
+  letter-spacing: 0.02em;
   line-height: 1.2;
   white-space: nowrap;
 }

@@ -1,13 +1,20 @@
 ﻿/**
- * Módulo Login — Gestión PQRS corporativo.
+ * Módulo Login — Demo Sistema PQRS (acceso simulado).
  */
 const LoginModule = (function ($) {
   'use strict';
 
   const DEMO_ACCOUNTS = [
     { role: 'Administrador', email: 'admin@SCKsystems.com.co', password: 'Admin@2026!' },
-    { role: 'Operador', email: 'operador@SCKsystems.com.co', password: 'Oper@2026!' },
-    { role: 'Supervisor', email: 'supervisor@SCKsystems.com.co', password: 'Super@2026!' }
+    { role: 'Funcionario', email: 'operador@SCKsystems.com.co', password: 'Oper@2026!' },
+    { role: 'Ciudadano', email: 'ciudadano@SCKsystems.com.co', password: 'Ciudadano@2026!' }
+  ];
+
+  const LOGIN_STEPS = [
+    'Validando credenciales...',
+    'Consultando permisos...',
+    'Preparando panel...',
+    'Iniciando sesión...'
   ];
 
   function renderDemoAccounts() {
@@ -44,16 +51,32 @@ const LoginModule = (function ($) {
     $('#login-email, #login-password').addClass('field-error');
   }
 
-  function setLoadingState($btn, isLoading) {
+  function setLoadingState($btn, isLoading, stepText) {
     if (isLoading) {
       $btn.prop('disabled', true).addClass('is-loading').html(
-        '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>' +
-        ' Verificando credenciales'
+        '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> ' +
+        (stepText || 'Validando credenciales...')
       );
       return;
     }
 
     $btn.prop('disabled', false).removeClass('is-loading').text('Ingresar al sistema');
+  }
+
+  function runLoginAnimation($btn) {
+    return new Promise(function (resolve) {
+      let index = 0;
+      setLoadingState($btn, true, LOGIN_STEPS[0]);
+      const timer = setInterval(function () {
+        index += 1;
+        if (index >= LOGIN_STEPS.length) {
+          clearInterval(timer);
+          resolve();
+          return;
+        }
+        setLoadingState($btn, true, LOGIN_STEPS[index]);
+      }, 700);
+    });
   }
 
   function validateForm(email, password) {
@@ -135,29 +158,32 @@ const LoginModule = (function ($) {
     }
 
     $alert.empty();
-    setLoadingState($btn, true);
 
-    setTimeout(function () {
-      AuthService.login(email, password)
-        .then(function (user) {
-          if (!user) {
-            App.showAlert($alert, 'Credenciales incorrectas. Verifique su correo y contraseña.', 'danger');
-            return;
-          }
-          AuthService.setCurrentUser(user, remember);
-          sessionStorage.setItem('fpqrs_session_notice', JSON.stringify({
-            type: 'login',
-            name: user.name
-          }));
-          window.location.href = AuthService.getHomePage();
-        })
-        .catch(function () {
-          App.showAlert($alert, 'No se pudo validar el inicio de sesión. Intente nuevamente.', 'danger');
-        })
-        .finally(function () {
-          setLoadingState($btn, false);
-        });
-    }, 3000);
+    runLoginAnimation($btn).then(function () {
+      return AuthService.login(email, password);
+    }).then(function (user) {
+      if (!user) {
+        App.showAlert($alert, 'Credenciales incorrectas. Use una cuenta de demostración.', 'danger');
+        setLoadingState($btn, false);
+        if (window.Virtualito && Virtualito.speak) {
+          Virtualito.speak('Acceso demo', 'Utiliza las cuentas de demostración para ingresar como Ciudadano, Funcionario o Administrador.');
+        }
+        return;
+      }
+      AuthService.setCurrentUser(user, remember);
+      sessionStorage.setItem('fpqrs_session_notice', JSON.stringify({
+        type: 'login',
+        name: user.name
+      }));
+      if (window.Virtualito && Virtualito.navigateWithSkeleton) {
+        Virtualito.navigateWithSkeleton(AuthService.getHomePage(), 'Preparando panel...');
+      } else {
+        window.location.href = AuthService.getHomePage();
+      }
+    }).catch(function () {
+      App.showAlert($alert, 'No se pudo validar el inicio de sesión. Intente nuevamente.', 'danger');
+      setLoadingState($btn, false);
+    });
   }
 
   function init() {
@@ -181,6 +207,9 @@ const LoginModule = (function ($) {
     $('#forgot-password').on('click', function (event) {
       event.preventDefault();
       App.showToast('Funcionalidad disponible en futuras versiones', 'info');
+      if (window.Virtualito && Virtualito.speak) {
+        Virtualito.speak('Acción simulada', 'Esta acción se encuentra simulada para efectos del demo.');
+      }
     });
 
     $(document).on('click', '.demo-account-row', function (event) {

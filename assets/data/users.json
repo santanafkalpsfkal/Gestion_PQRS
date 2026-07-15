@@ -2,22 +2,22 @@
   {
     "id": "usr-admin",
     "name": "Sofía Martínez",
-    "email": "admin@coopfinanzas.com.co",
+    "email": "admin@SCKsystems.com.co",
     "password": "Admin@2026!",
     "role": "administrador"
   },
   {
-    "id": "usr-operador",
+    "id": "usr-funcionario",
     "name": "Valentina Ospina Ríos",
-    "email": "operador@coopfinanzas.com.co",
+    "email": "operador@SCKsystems.com.co",
     "password": "Oper@2026!",
-    "role": "operador"
+    "role": "funcionario"
   },
   {
-    "id": "usr-supervisor",
-    "name": "Supervisor",
-    "email": "supervisor@coopfinanzas.com.co",
-    "password": "Super@2026!",
-    "role": "supervisor"
+    "id": "usr-ciudadano",
+    "name": "Carlos Pérez Ciudadano",
+    "email": "ciudadano@SCKsystems.com.co",
+    "password": "Ciudadano@2026!",
+    "role": "ciudadano"
   }
 ]

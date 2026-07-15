@@ -32,7 +32,26 @@ const Sidebar = (function ($) {
     return user && user.role === 'administrador';
   }
 
-  function getMenuSections() {
+  function getMenuSections(user) {
+    if (isCiudadanoUser(user)) {
+      return [
+        {
+          label: 'CANAL CIUDADANO',
+          items: [
+            { id: 'register-fpqrs', label: 'Registrar PQRS', icon: 'bi-pencil-square', href: 'fpqrs-form.html' },
+            { id: 'inbox', label: 'Consultar solicitudes', icon: 'bi-search', href: 'inbox.html' }
+          ]
+        }
+      ];
+    }
+    if (isFuncionarioUser(user)) {
+      return [
+        {
+          label: 'OPERACIÓN',
+          items: SIDEBAR_MENU[0].items
+        }
+      ];
+    }
     return SIDEBAR_MENU;
   }
 
@@ -94,7 +113,7 @@ const Sidebar = (function ($) {
   }
 
   function renderMenuSections(activePage, user) {
-    return getMenuSections().map(function (section) {
+    return getMenuSections(user).map(function (section) {
       const itemsHtml = section.items.map(function (item) {
         return renderMenuItem(item, activePage, user);
       }).join('');
@@ -126,20 +145,34 @@ const Sidebar = (function ($) {
     if (role === 'administrador') {
       return 'Administrador';
     }
-    if (role === 'operador') {
-      return 'Operador';
+    if (role === 'funcionario' || role === 'operador') {
+      return 'Funcionario';
+    }
+    if (role === 'ciudadano') {
+      return 'Ciudadano';
     }
     if (role === 'supervisor') {
-      return 'Asesor';
+      return 'Funcionario';
     }
     return role.charAt(0).toUpperCase() + role.slice(1);
   }
 
+  function isCiudadanoUser(user) {
+    return user && user.role === 'ciudadano';
+  }
+
+  function isFuncionarioUser(user) {
+    return user && (user.role === 'funcionario' || user.role === 'operador' || user.role === 'supervisor');
+  }
+
   function renderSidebarHeader() {
     return (
-      '<div class="sidebar-header sidebar-header--brand">' +
-        '<img src="../assets/img/Logo_SCKora_Red_Socia.png" alt="SCKsystems" class="sidebar-logo" width="40" height="40">' +
-        '<span class="sidebar-brand-text">Gestión PQRS</span>' +
+      '<div class="sidebar-header sidebar-header--brand" data-tour="nav">' +
+        '<img src="../assets/img/Logo_SCKora_Red_Socia.png" alt="SCKora Systems" class="sidebar-logo" width="40" height="40">' +
+        '<div class="sidebar-brand-copy">' +
+          '<span class="sidebar-brand-text">Demo Sistema PQRS</span>' +
+          '<span class="sidebar-brand-sub">Powered by SCKora Systems</span>' +
+        '</div>' +
       '</div>'
     );
   }
